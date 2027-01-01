@@ -12,6 +12,8 @@ Senior **Salesforce Marketing Cloud (SFMC)** and **Pardot (Account Engagement)**
 
 | Template | Platform | Highlights | Preview |
 |---|---|---|---|
+| [`unitingworld-master-template.html`](emails/unitingworld-master-template.html) | SFMC | UnitingWorld client template, 13 sections, Outlook fixes, stacked mobile layout. Shown with permission | [View](https://faisalirfan143.github.io/emails/previews/unitingworld-master.html) |
+| [`nuix-executive-briefing.html`](emails/nuix-executive-briefing.html) | Pardot | Nuix client eDM, repeatable rows and editable regions. Shown with permission | [View](https://faisalirfan143.github.io/emails/previews/nuix-executive-briefing.html) |
 | [`pardot-master-template.html`](emails/pardot-master-template.html) | Pardot | 11-block drag-and-drop library, `pardot-repeatable` / `pardot-region`, dark mode, VML buttons | [View](https://faisalirfan143.github.io/emails/previews/pardot-master.html) |
 | [`webinar-edm-dark.html`](emails/webinar-edm-dark.html) | Pardot | Dark-by-design campaign, two-session layout that restacks on mobile, images-off safe CTAs | [View](https://faisalirfan143.github.io/emails/previews/webinar-dark.html) |
 | [`responsive-master-template.html`](emails/responsive-master-template.html) | SFMC | AMPscript personalisation, hybrid layout, alias-tracked links, system-string footer | [View](https://faisalirfan143.github.io/emails/previews/sfmc-master.html) |
@@ -87,7 +89,7 @@ faisalirfan143.github.io/
 
 ## A note on the samples
 
-The Nuix landing page is shown with permission. All other templates use **Northwind Learning**, a fictional brand. Other client work is under NDA, so these builds show the same patterns and standards I ship in production without any client code, copy or assets.
+Nuix and UnitingWorld work is shown with permission. All other templates use **Northwind Learning**, a fictional brand. Other client work is under NDA, so these builds show the same patterns and standards I ship in production without any client code, copy or assets.
 
 ## Contact
 
