@@ -1,0 +1,257 @@
+<script runat="server" language="javascript">
+/*
+  NORTHWIND LEARNING (fictional brand) | Author: Faisal Irfan | CLOUDPAGE: LANDING PAGE WITH REGISTRATION FORM
+  The form posts back to this same page. This block runs first: it checks the
+  input, saves it to a Data Extension, and sets the values the page prints.
+
+  Data Extension 1: Webinar_Registrations (sendable on EmailAddress)
+    EmailAddress  EmailAddress, primary key
+    FirstName, LastName, Country          Text 50
+    Company, JobTitle, PageName           Text 100, nullable
+    UtmSource, UtmMedium, UtmCampaign     Text 100, nullable
+    Consent       Boolean, default False
+    ConsentText   Text 500, nullable
+    ConsentAt     Date, nullable
+    SubmittedAt   Date
+  Data Extension 2: CloudPage_Error_Log
+    Page Text 100, Error Text 4000, LoggedAt Date
+*/
+var CONFIG = {
+  dataExtension: "Webinar_Registrations",
+  errorLog:      "CloudPage_Error_Log",
+  pageName:      "data-careers-webinar",
+  pageTitle:     "Starting a career in data | Northwind Learning",
+  description:   "A free 45-minute webinar on moving into a data career.",
+  consentText:   "I agree to receive course news by email. I can unsubscribe at any time."
+};
+
+function set(name, value) { Platform.Variable.SetValue("@" + name, value); }
+
+function field(name, maxLength) {
+  var v = Platform.Request.GetFormField(name);
+  v = v ? String(v).replace(/^\s+|\s+$/g, "") : "";
+  return v.substring(0, maxLength);
+}
+
+function query(name) {
+  var v = Platform.Request.GetQueryStringParameter(name);
+  return v ? String(v).substring(0, 100) : "";
+}
+
+/* Values typed by a visitor are printed back after an error, so escape them */
+function escapeHtml(v) {
+  return v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+set("pageTitle", CONFIG.pageTitle);
+set("description", CONFIG.description);
+set("consentText", CONFIG.consentText);
+set("status", "form");
+
+/* The page can contain personal details after an error, so never cache it */
+Platform.Response.SetResponseHeader("Cache-Control", "no-store");
+
+var input = {
+  firstName: field("firstName", 50),
+  lastName:  field("lastName", 50),
+  email:     field("email", 254).toLowerCase(),
+  company:   field("company", 100),
+  jobTitle:  field("jobTitle", 100),
+  country:   field("country", 50)
+};
+var consent = field("consent", 5) == "yes";
+
+var errors = { firstName: "", lastName: "", email: "", company: "", country: "" };
+var valid = true;
+
+if (field("submitted", 1) == "1") {
+  if (!input.firstName) { errors.firstName = "Enter your first name."; }
+  if (!input.lastName)  { errors.lastName  = "Enter your last name."; }
+  if (!input.company)   { errors.company   = "Enter your company."; }
+  if (!input.country)   { errors.country   = "Choose your country."; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.email)) {
+    errors.email = "Enter a valid work email, for example name@company.com.";
+  }
+  for (var e in errors) { if (errors[e]) { valid = false; } }
+
+  if (field("website", 100)) {
+    /* Hidden field that only bots fill. Show success, save nothing. */
+    set("status", "success");
+  } else if (!valid) {
+    set("status", "invalid");
+  } else {
+    try {
+      var columns = ["FirstName", "LastName", "Company", "JobTitle", "Country", "PageName",
+                     "UtmSource", "UtmMedium", "UtmCampaign", "SubmittedAt"];
+      var values  = [input.firstName, input.lastName, input.company, input.jobTitle, input.country,
+                     CONFIG.pageName, query("utm_source"), query("utm_medium"), query("utm_campaign"),
+                     Platform.Function.Now()];
+
+      /* Write consent only when it is given. Leaving the box empty on a second
+         visit must not wipe the record of an earlier opt-in. */
+      if (consent) {
+        columns.push("Consent", "ConsentText", "ConsentAt");
+        values.push("True", CONFIG.consentText, Platform.Function.Now());
+      }
+
+      /* Keyed on email: a repeat or a page refresh updates the same row */
+      Platform.Function.UpsertData(CONFIG.dataExtension, ["EmailAddress"], [input.email], columns, values);
+      set("status", "success");
+    } catch (ex) {
+      set("status", "failed");
+      try {
+        Platform.Function.InsertData(CONFIG.errorLog, ["Page", "Error", "LoggedAt"],
+          [CONFIG.pageName, Platform.Function.Stringify(ex).substring(0, 4000), Platform.Function.Now()]);
+      } catch (ignore) {}
+    }
+  }
+}
+
+for (var i in input)  { set(i, escapeHtml(input[i])); }
+for (var k in errors) { set("err_" + k, errors[k]); }
+set("consentChecked", consent ? "checked" : "");
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="%%=v(@description)=%%">
+<title>%%=v(@pageTitle)=%%</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;color:#33414e;background:#fff}
+img{max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:#0b3b4a;color:#fff;padding:20px 0}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;padding:64px 20px 80px;align-items:start}
+h1{font-size:clamp(34px,4.4vw,54px);line-height:1.1;letter-spacing:-.02em;color:#0b3b4a;margin:0 0 20px}
+.copy h2{font-size:22px;color:#0b3b4a;margin:32px 0 8px}
+.copy p,.copy ul{margin:0 0 16px}
+.copy ul{padding-left:1.2em}
+.panel{background:#eef5f4;border-radius:10px;padding:30px 28px}
+.panel h2{font-size:26px;line-height:1.25;color:#0b3b4a;margin:0 0 18px}
+footer{border-top:1px solid #d5dfe2;padding:24px 0;font-size:14px;color:#52616c}
+@media (max-width:800px){.cols{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:36px;padding-bottom:48px}.panel{padding:24px 20px}}
+/* Form */
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.trap{position:absolute;left:-9999px}
+.field{margin:0 0 14px}
+#lp-form input[type="text"],#lp-form input[type="email"],#lp-form select{
+  display:block;width:100%;min-height:46px;padding:11px 14px;
+  font-family:inherit;font-size:16px;line-height:1.4;color:#1f2224;
+  background-color:#fff;border:1px solid #7d8893;border-radius:6px;
+  transition:border-color .15s ease,box-shadow .15s ease;
+}
+#lp-form input:focus,#lp-form select:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.25);outline:2px solid transparent}
+#lp-form input::placeholder{color:#5d6872;opacity:1}
+#lp-form [aria-invalid="true"]{border-color:#d92d20}
+.field-error{font-size:13px;color:#b42318;margin:6px 0 0}
+.form-alert{font-size:14px;color:#b42318;background:#fef3f2;border-radius:6px;padding:10px 12px;margin:0 0 16px}
+.form-message p{font-size:16px;line-height:1.6;color:#3d4650}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:#4a5560}
+.consent input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:#0f766e}
+#lp-form button{
+  display:block;width:100%;margin:20px 0 0;padding:13px 20px;
+  font-family:inherit;font-size:16px;font-weight:500;line-height:1.3;color:#fff;
+  background:#0f766e;border:0;border-radius:6px;cursor:pointer;transition:background-color .2s ease;
+}
+#lp-form button:hover{background:#0b5d57}
+#lp-form button:focus-visible{outline:3px solid #0f766e;outline-offset:3px}
+#lp-form button[disabled]{opacity:.65;cursor:default}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="https://faisalirfan143.github.io/assets/img/logo-dark.png" alt="Northwind Learning" width="180"></div></header>
+<main class="wrap cols">
+<div class="copy">
+<h1>Starting a career in data</h1>
+<p>A free 45-minute webinar for people who want to move into data work and are not sure where to begin.</p>
+<h2>What we will cover</h2>
+<ul>
+<li>The difference between analyst, engineer and scientist roles</li>
+<li>Which skills to learn first, and which can wait</li>
+<li>How to build a small project that shows what you can do</li>
+</ul>
+<h2>Who it is for</h2>
+<p>Anyone changing career. You do not need a technical background.</p>
+</div>
+<div class="panel">
+%%[ IF @status == "success" THEN ]%%
+<div class="form-message" role="status">
+<h2>Thank you</h2>
+<p>Your place is saved. We will email you the joining link.</p>
+</div>
+%%[ ELSE ]%%
+<h2>Save your place</h2>
+%%[ IF @status == "invalid" THEN ]%%<p class="form-alert" role="alert">Please check the highlighted fields.</p>%%[ ENDIF ]%%
+%%[ IF @status == "failed" THEN ]%%<p class="form-alert" role="alert">We could not save your details. Please try again in a few minutes.</p>%%[ ENDIF ]%%
+<form method="post" id="lp-form">
+<input type="hidden" name="submitted" value="1">
+<div class="field">
+<label class="sr" for="firstName">First name*</label>
+<input type="text" id="firstName" name="firstName" placeholder="First name*" value="%%=v(@firstName)=%%" maxlength="50" autocomplete="given-name" required %%[ IF NOT EMPTY(@err_firstName) THEN ]%%aria-invalid="true" aria-describedby="err-firstName"%%[ ENDIF ]%%>
+%%[ IF NOT EMPTY(@err_firstName) THEN ]%%<p class="field-error" id="err-firstName">%%=v(@err_firstName)=%%</p>%%[ ENDIF ]%%
+</div>
+<div class="field">
+<label class="sr" for="lastName">Last name*</label>
+<input type="text" id="lastName" name="lastName" placeholder="Last name*" value="%%=v(@lastName)=%%" maxlength="50" autocomplete="family-name" required %%[ IF NOT EMPTY(@err_lastName) THEN ]%%aria-invalid="true" aria-describedby="err-lastName"%%[ ENDIF ]%%>
+%%[ IF NOT EMPTY(@err_lastName) THEN ]%%<p class="field-error" id="err-lastName">%%=v(@err_lastName)=%%</p>%%[ ENDIF ]%%
+</div>
+<div class="field">
+<label class="sr" for="email">Work email*</label>
+<input type="email" id="email" name="email" placeholder="Work email*" value="%%=v(@email)=%%" maxlength="254" autocomplete="email" required %%[ IF NOT EMPTY(@err_email) THEN ]%%aria-invalid="true" aria-describedby="err-email"%%[ ENDIF ]%%>
+%%[ IF NOT EMPTY(@err_email) THEN ]%%<p class="field-error" id="err-email">%%=v(@err_email)=%%</p>%%[ ENDIF ]%%
+</div>
+<div class="field">
+<label class="sr" for="company">Company*</label>
+<input type="text" id="company" name="company" placeholder="Company*" value="%%=v(@company)=%%" maxlength="100" autocomplete="organization" required %%[ IF NOT EMPTY(@err_company) THEN ]%%aria-invalid="true" aria-describedby="err-company"%%[ ENDIF ]%%>
+%%[ IF NOT EMPTY(@err_company) THEN ]%%<p class="field-error" id="err-company">%%=v(@err_company)=%%</p>%%[ ENDIF ]%%
+</div>
+<div class="field">
+<label class="sr" for="jobTitle">Job title</label>
+<input type="text" id="jobTitle" name="jobTitle" placeholder="Job title" value="%%=v(@jobTitle)=%%" maxlength="100" autocomplete="organization-title">
+</div>
+<div class="field">
+<label class="sr" for="country">Country*</label>
+<select id="country" name="country" data-selected="%%=v(@country)=%%" autocomplete="country-name" required %%[ IF NOT EMPTY(@err_country) THEN ]%%aria-invalid="true" aria-describedby="err-country"%%[ ENDIF ]%%>
+<option value="">Country*</option>
+<option>Australia</option>
+<option>Germany</option>
+<option>Ireland</option>
+<option>New Zealand</option>
+<option>Singapore</option>
+<option>United Kingdom</option>
+<option>United States</option>
+<option>Other</option>
+</select>
+%%[ IF NOT EMPTY(@err_country) THEN ]%%<p class="field-error" id="err-country">%%=v(@err_country)=%%</p>%%[ ENDIF ]%%
+</div>
+<div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<label class="consent"><input type="checkbox" name="consent" value="yes" %%=v(@consentChecked)=%%><span>%%=v(@consentText)=%%</span></label>
+<button type="submit">Submit</button>
+</form>
+%%[ ENDIF ]%%
+</div>
+</main>
+<footer><div class="wrap">&copy; %%=Format(Now(),"yyyy")=%% Northwind Learning, a fictional brand.</div></footer>
+<script>
+(function () {
+  var form = document.getElementById("lp-form");
+  if (!form) { return; }
+  /* After an error, show the country the visitor had already chosen */
+  var country = document.getElementById("country");
+  if (country.getAttribute("data-selected")) { country.value = country.getAttribute("data-selected"); }
+  var firstError = form.querySelector('[aria-invalid="true"]');
+  if (firstError) { firstError.focus(); }
+  /* Stop a double click from sending the form twice */
+  form.addEventListener("submit", function () {
+    var button = form.querySelector("button");
+    button.disabled = true;
+    button.textContent = "Sending...";
+  });
+})();
+</script>
+</body>
+</html>
