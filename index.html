@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Faisal Irfan | Senior Marketing Cloud & Pardot Developer</title>
-<meta name="description" content="Faisal Irfan, senior Marketing Cloud, Pardot and GoHighLevel developer. 10 years and 8 Salesforce certifications. Open to full-time roles, freelance and white-label work.">
+<meta name="description" content="Faisal Irfan, senior Salesforce Marketing Cloud developer. 7 years in SFMC and Pardot, 7 Salesforce credentials. Journeys, AMPscript, SSJS, SQL, REST and SOAP samples. Open to full-time remote roles.">
 <meta name="theme-color" content="#0a0f1c">
 <meta property="og:title" content="Faisal Irfan | Senior Marketing Cloud & Pardot Developer">
-<meta property="og:description" content="Case studies, funnels, journeys and production code for GoHighLevel, Salesforce Marketing Cloud and Pardot.">
+<meta property="og:description" content="Live demos, journeys, integrations and tested code for Salesforce Marketing Cloud and Pardot.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://faisal8143.github.io/">
-<meta property="og:image" content="https://faisal8143.github.io/assets/img/og-portfolio.png">
+<meta property="og:url" content="https://faisalirfan143.github.io/">
+<meta property="og:image" content="https://faisalirfan143.github.io/assets/img/og-portfolio.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -126,6 +126,14 @@ h2{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-.02em;margin:
 .card p{margin:0;color:var(--muted);font-size:15px}
 .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand)}
 .ico svg{width:22px;height:22px}
+
+/* Proof list */
+.proof{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.proof li{display:grid;grid-template-columns:1.5fr 1fr;gap:8px 32px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.proof b{display:block;font-size:16px}.proof span{color:var(--muted);font-size:15px}
+.proof-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.proof-links a{font-weight:600;font-size:15px;padding:4px 0}
+@media (max-width:760px){.proof li{grid-template-columns:1fr}}
 
 /* Work samples */
 .work{display:grid;grid-template-columns:280px 1fr;gap:24px;align-items:start}
@@ -252,6 +260,7 @@ pre{margin:0;padding:18px;overflow:auto;max-height:520px;color:var(--code-text);
 .contact .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
 .contact .btn-ghost:hover{border-color:#fff;color:#fff}
 .contact .cta{justify-content:center}
+.contact .email-line{margin:18px auto 0}
 
 footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:80px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
@@ -270,7 +279,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
   <div class="container nav-in">
     <a href="#top" class="logo" aria-label="Faisal Irfan, home"><span class="logo-mark">FI</span><span>Faisal Irfan</span></a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#cases">Case studies</a><a href="#ampscript">AMPscript</a><a href="#journey">Journeys</a><a href="#architecture">Architecture</a><a href="#preview">Emails</a><a href="#ghl">Funnels</a><a href="#work">Code</a><a href="#certs">Certs</a>
+      <a href="#cases">Case studies</a><a href="#ampscript">AMPscript</a><a href="#journey">Journeys</a><a href="#architecture">Data model</a><a href="#integration">Integration</a><a href="#preview">Emails</a><a href="#work">Code</a><a href="#certs">Certs</a>
     </nav>
     <div class="nav-actions">
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">
@@ -284,20 +293,20 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
     </div>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-    <a href="#services">Services</a><a href="#offers">Offers</a><a href="#cases">Case studies</a><a href="#work">Code</a><a href="#preview">Emails</a><a href="#ampscript">AMPscript</a><a href="#journey">Journeys</a><a href="#architecture">Architecture</a><a href="#ghl">Funnels</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#opensource">Open source</a><a href="#experience">Experience</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    <a href="#proof">Skills with proof</a><a href="#services">Services</a><a href="#cases">Case studies</a><a href="#work">Code</a><a href="#preview">Emails</a><a href="#ampscript">AMPscript</a><a href="#journey">Journeys</a><a href="#architecture">Data model</a><a href="#integration">Integration &amp; support</a><a href="#ghl">Funnels</a><a href="#offers">Offers</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#opensource">Open source</a><a href="#experience">Experience</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main id="main">
 <div class="hero" id="top">
   <div class="container">
-    <span class="badge"><span class="dot"></span>Open to full-time roles · also freelance &amp; white-label</span>
+    <span class="badge"><span class="dot"></span>Available now for full-time remote roles</span>
     <h1>Senior <span class="grad">Marketing Cloud &amp; Pardot</span> Developer</h1>
-    <p class="lead">I help agencies and in-house marketing teams ship Marketing Cloud and Pardot work that renders everywhere, personalises correctly and is ready for MC Next. From SQL and AMPscript to journeys, Engagement Studio and Sales hand-off. I also build on Braze, Marketo, Klaviyo and Mailchimp. Available for full-time roles as well as project and white-label work.</p>
+    <p class="lead">I build customer journeys, automations and personalised campaigns in Salesforce Marketing Cloud, along with the SQL, AMPscript, SSJS and API work behind them. 7 years in Marketing Cloud and Pardot, most recently at Monks, for enterprise clients including Open Universities Australia, Cochlear and James Hardie.</p>
     <div class="cta">
-      <a class="btn btn-primary" href="#contact">Get a fixed-price scope
+      <a class="btn btn-primary" href="#contact">Contact me
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn btn-ghost" href="#work">View my work
+      <a class="btn btn-ghost" href="#proof">See skills with proof
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/faisalirfan-sfmc" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
@@ -305,13 +314,32 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>10</b><span>Years in web, email &amp; marketing automation</span></div>
-      <div class="stat"><b>8×</b><span>Salesforce certified</span></div>
-      <div class="stat"><b>10+</b><span>Enterprise brands delivered</span></div>
-      <div class="stat"><b>3</b><span>Open-source tools for MC developers</span></div>
+      <div class="stat"><b>7</b><span>Years in Marketing Cloud &amp; Pardot</span></div>
+      <div class="stat"><b>10</b><span>Years in web &amp; email development</span></div>
+      <div class="stat"><b>7</b><span>Active Salesforce credentials</span></div>
+      <div class="stat"><b>10+</b><span>Enterprise &amp; non-profit clients</span></div>
     </div>
   </div>
 </div>
+
+<section id="proof">
+  <div class="container">
+    <div class="eyebrow">Skills with proof</div>
+    <h2>What a Marketing Cloud team needs, and where to check it</h2>
+    <p class="sub">Each skill links to a live demo or readable code. The Nuix page is shown with permission. Other samples use a fictional brand because client work is under NDA.</p>
+    <ul class="proof">
+      <li><div><b>Journey Builder &amp; Automation Studio</b><span>Entry rules, waits, splits, goals, exits and scheduled queries</span></div><div class="proof-links"><a href="sfmc/journeys/journey-simulator.html" target="_blank" rel="noopener">Run the journey simulator</a><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/journeys/enrolment-nurture-journey.md" target="_blank" rel="noopener">Read the design</a></div></li>
+      <li><div><b>AMPscript &amp; SSJS</b><span>Lookups with fallbacks, dynamic content, form handling and error logging</span></div><div class="proof-links"><a href="sfmc/ampscript/dynamic-demo.html" target="_blank" rel="noopener">Run the AMPscript demo</a><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ssjs/cloudpage-form-handler.ssjs" target="_blank" rel="noopener">SSJS handler</a></div></li>
+      <li><div><b>SQL for segmentation &amp; reporting</b><span>Dedupe, engagement scoring, suppression with the reason kept</span></div><div class="proof-links"><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/engaged-subscribers-90d.sql" target="_blank" rel="noopener">Engagement scoring</a><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/subscriber-attributes-suppression.sql" target="_blank" rel="noopener">Suppression build</a></div></li>
+      <li><div><b>Data Extensions &amp; Contact Builder</b><span>Keys, relationships and attribute groups across channels</span></div><div class="proof-links"><a href="sfmc/data-model/data-model.html" target="_blank" rel="noopener">Explore the data model</a></div></li>
+      <li><div><b>REST &amp; SOAP integration</b><span>Token handling, batching, retries and paging, covered by 10 automated tests</span></div><div class="proof-links"><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/integration/mc-client.js" target="_blank" rel="noopener">API client</a><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/integration/mc-client.test.js" target="_blank" rel="noopener">Tests</a></div></li>
+      <li><div><b>Salesforce CRM data</b><span>Synchronized Sales Cloud and Service Cloud data, with open cases held back</span></div><div class="proof-links"><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/crm-sync-case-suppression.sql" target="_blank" rel="noopener">CRM audience query</a></div></li>
+      <li><div><b>Email, SMS, push &amp; WhatsApp</b><span>Consent per channel and one message per person</span></div><div class="proof-links"><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/channel-eligibility.sql" target="_blank" rel="noopener">Channel selection query</a></div></li>
+      <li><div><b>Responsive email &amp; CloudPages</b><span>Outlook, Gmail, Apple Mail, dark mode and accessible markup</span></div><div class="proof-links"><a href="sfmc/cloudpages/nuix-landing-page-demo.html" target="_blank" rel="noopener">Nuix CloudPage demo</a><a href="sfmc/cloudpages/landing-page-demo.html" target="_blank" rel="noopener">Webinar CloudPage demo</a><a href="#preview">Email gallery</a><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/cloudpages/preference-center.html" target="_blank" rel="noopener">Preference centre</a></div></li>
+      <li><div><b>Troubleshooting, UAT &amp; deployment</b><span>Fault finding for journeys, data sync, rendering and delivery</span></div><div class="proof-links"><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/operations/troubleshooting-runbook.md" target="_blank" rel="noopener">Runbook</a><a href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/operations/uat-deployment-checklist.md" target="_blank" rel="noopener">UAT checklist</a></div></li>
+    </ul>
+  </div>
+</section>
 
 <section id="services" class="alt">
   <div class="container">
@@ -324,35 +352,13 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h5a4 4 0 0 1 4 4v5"/></svg></div>
         <h3>Journeys & automation</h3><p>Journey Builder and Automation Studio programs with entry logic, decision splits, waits and data-driven triggers.</p></div>
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
-        <h3>AMPscript & SSJS</h3><p>Dynamic personalisation, lookups and fallbacks, plus CloudPages with secure form handling and API integrations.</p></div>
+        <h3>AMPscript, SSJS &amp; APIs</h3><p>Dynamic personalisation, lookups and fallbacks, CloudPages with secure form handling, and REST and SOAP integration.</p></div>
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
         <h3>Data & segmentation</h3><p>SQL queries on Data Extensions and data views for audiences, engagement scoring and reporting.</p></div>
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
         <h3>Pardot / Account Engagement</h3><p>Email and landing page templates, forms, Engagement Studio programs, scoring and grading.</p></div>
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
         <h3>Marketing Cloud Next</h3><p>Certified on Salesforce's next-generation Marketing Cloud, with hands-on work in my own MC Next org.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="offers">
-  <div class="container">
-    <div class="eyebrow">Ways to work together</div>
-    <h2>Fixed-scope offers for teams and agencies</h2>
-    <p class="sub">Clear scope, fixed price. Salesforce partner agencies can white-label any of these.</p>
-    <div class="grid-2">
-      <div class="card reveal"><span class="offer-meta">1–2 weeks · fixed price</span>
-        <h3>MC Next readiness audit</h3><p>Know what moves, what has to be rebuilt and what it will cost before you start a Marketing Cloud Next migration.</p>
-        <ul class="offer-list"><li>Inventory of AMPscript, SSJS, LookupRows and CloudPages</li><li>Data extension, consent and identity review</li><li>Risk report and a phased migration roadmap</li></ul></div>
-      <div class="card reveal"><span class="offer-meta">Monthly retainer</span>
-        <h3>White-label build support</h3><p>Extra build capacity for agencies when the queue backs up, on AEST, GMT or US-morning hours.</p>
-        <ul class="offer-list"><li>Emails, Content Builder templates, journeys, SQL</li><li>CloudPages, preference centres, Pardot forms</li><li>Braze, Marketo, Klaviyo and Mailchimp builds</li></ul></div>
-      <div class="card reveal"><span class="offer-meta">Fixed price</span>
-        <h3>AI-ready template system</h3><p>A modular master template that AI-drafted content can drop into without breaking brand, accessibility or rendering.</p>
-        <ul class="offer-list"><li>Slot-based master template, dark-mode tested</li><li>Locked brand blocks and content rules</li><li>Ready for Agentforce and Einstein content</li></ul></div>
-      <div class="card reveal"><span class="offer-meta">Fixed price</span>
-        <h3>Pardot health check</h3><p>For B2B teams on Account Engagement who want templates, forms and lead flow working properly.</p>
-        <ul class="offer-list"><li>Master email and landing page templates</li><li>Form styling, handlers and validation</li><li>Sync, scoring and grading fixes</li></ul></div>
     </div>
   </div>
 </section>
@@ -374,7 +380,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
           <li><b>Exit &amp; goal</b><span>Leaves the moment they apply; goal = application in 30 days</span></li>
         </ol>
         <ul class="tags"><li>Journey Builder</li><li>Automation Studio</li><li>SQL</li><li>AMPscript</li><li>SSJS</li><li>MC Connect</li></ul>
-        <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/journeys/enrolment-nurture-journey.md" target="_blank" rel="noopener">Read the full design &rarr;</a>
+        <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/journeys/enrolment-nurture-journey.md" target="_blank" rel="noopener">Read the full design &rarr;</a>
       </article>
       <article class="case reveal">
         <div class="case-head"><span class="pick-tag">Pardot</span><h3>B2B nurture + scoring &amp; grading</h3>
@@ -387,7 +393,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
           <li><b>Recycle</b><span>Closed-lost opportunities reset and return to nurture</span></li>
         </ol>
         <ul class="tags"><li>Engagement Studio</li><li>Scoring &amp; grading</li><li>Automation rules</li><li>Form handlers</li><li>Salesforce sync</li></ul>
-        <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/pardot/programs/engagement-studio-nurture.md" target="_blank" rel="noopener">Read the full design &rarr;</a>
+        <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/pardot/programs/engagement-studio-nurture.md" target="_blank" rel="noopener">Read the full design &rarr;</a>
       </article>
     </div>
   </div>
@@ -541,9 +547,9 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
   &lt;tr pardot-repeatable=&quot;&quot;&gt;
     &lt;td class=&quot;dm-card px&quot; style=&quot;background:#FFFFFF;padding:28px 40px;border-radius:12px 12px 0 0;&quot; bgcolor=&quot;#FFFFFF&quot;&gt;
       &lt;div pardot-region=&quot;&quot;&gt;
-        &lt;a href=&quot;https://faisal8143.github.io/&quot; target=&quot;_blank&quot;&gt;
-          &lt;img class=&quot;logo-dark&quot; src=&quot;https://faisal8143.github.io/assets/img/logo-dark.png&quot; width=&quot;200&quot; height=&quot;48&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:200px;height:48px;&quot;&gt;
-          &lt;!--[if !mso]&gt;&lt;!--&gt;&lt;img class=&quot;logo-light&quot; src=&quot;https://faisal8143.github.io/assets/img/logo-light.png&quot; width=&quot;200&quot; height=&quot;48&quot; alt=&quot;Northwind Learning&quot; style=&quot;display:none;max-height:0;overflow:hidden;width:200px;height:48px;&quot;&gt;&lt;!--&lt;![endif]--&gt;
+        &lt;a href=&quot;https://faisalirfan143.github.io/&quot; target=&quot;_blank&quot;&gt;
+          &lt;img class=&quot;logo-dark&quot; src=&quot;https://faisalirfan143.github.io/assets/img/logo-dark.png&quot; width=&quot;200&quot; height=&quot;48&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:200px;height:48px;&quot;&gt;
+          &lt;!--[if !mso]&gt;&lt;!--&gt;&lt;img class=&quot;logo-light&quot; src=&quot;https://faisalirfan143.github.io/assets/img/logo-light.png&quot; width=&quot;200&quot; height=&quot;48&quot; alt=&quot;Northwind Learning&quot; style=&quot;display:none;max-height:0;overflow:hidden;width:200px;height:48px;&quot;&gt;&lt;!--&lt;![endif]--&gt;
         &lt;/a&gt;
       &lt;/div&gt;
     &lt;/td&gt;
@@ -553,7 +559,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
   &lt;tr pardot-repeatable=&quot;&quot;&gt;
     &lt;td class=&quot;dm-card&quot; style=&quot;background:#FFFFFF;&quot; bgcolor=&quot;#FFFFFF&quot;&gt;
       &lt;div pardot-region=&quot;&quot;&gt;
-        &lt;a href=&quot;https://example.edu/enrol&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisal8143.github.io/assets/img/hero-pardot.png&quot; width=&quot;600&quot; height=&quot;300&quot; alt=&quot;Enrolments are open for Term 1, 2027&quot; style=&quot;width:600px;height:auto;max-width:600px;&quot;&gt;&lt;/a&gt;
+        &lt;a href=&quot;https://example.edu/enrol&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisalirfan143.github.io/assets/img/hero-pardot.png&quot; width=&quot;600&quot; height=&quot;300&quot; alt=&quot;Enrolments are open for Term 1, 2027&quot; style=&quot;width:600px;height:auto;max-width:600px;&quot;&gt;&lt;/a&gt;
       &lt;/div&gt;
     &lt;/td&gt;
   &lt;/tr&gt;
@@ -599,7 +605,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
       &lt;!--[if mso]&gt;&lt;table role=&quot;presentation&quot; width=&quot;520&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td width=&quot;250&quot; valign=&quot;top&quot;&gt;&lt;![endif]--&gt;
       &lt;div class=&quot;stack stack-gap&quot; style=&quot;display:inline-block;width:250px;vertical-align:top;padding:0 0 24px;&quot;&gt;
         &lt;div pardot-region=&quot;&quot;&gt;
-          &lt;a href=&quot;https://example.edu/online&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisal8143.github.io/assets/img/card-online.png&quot; width=&quot;250&quot; height=&quot;150&quot; alt=&quot;Study online&quot; style=&quot;width:250px;height:auto;border-radius:10px;&quot;&gt;&lt;/a&gt;
+          &lt;a href=&quot;https://example.edu/online&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisalirfan143.github.io/assets/img/card-online.png&quot; width=&quot;250&quot; height=&quot;150&quot; alt=&quot;Study online&quot; style=&quot;width:250px;height:auto;border-radius:10px;&quot;&gt;&lt;/a&gt;
           &lt;h3 class=&quot;dm-head&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:24px;font-weight:bold;color:#0A1F44;margin:18px 0 8px;&quot;&gt;Study 100% online&lt;/h3&gt;
           &lt;p class=&quot;dm-text&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#334155;margin:0 0 12px;&quot;&gt;Live and on-demand classes you can join from anywhere.&lt;/p&gt;
           &lt;a href=&quot;https://example.edu/online&quot; target=&quot;_blank&quot; class=&quot;dm-link&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#0B5CAD;&quot;&gt;Explore courses &amp;rarr;&lt;/a&gt;
@@ -608,7 +614,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
       &lt;!--[if mso]&gt;&lt;/td&gt;&lt;td width=&quot;20&quot;&gt;&lt;/td&gt;&lt;td width=&quot;250&quot; valign=&quot;top&quot;&gt;&lt;![endif]--&gt;
       &lt;div class=&quot;stack stack-gap&quot; style=&quot;display:inline-block;width:250px;vertical-align:top;padding:0 0 24px;&quot;&gt;
         &lt;div pardot-region=&quot;&quot;&gt;
-          &lt;a href=&quot;https://example.edu/advisor&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisal8143.github.io/assets/img/card-advisor.png&quot; width=&quot;250&quot; height=&quot;150&quot; alt=&quot;Talk to an advisor&quot; style=&quot;width:250px;height:auto;border-radius:10px;&quot;&gt;&lt;/a&gt;
+          &lt;a href=&quot;https://example.edu/advisor&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisalirfan143.github.io/assets/img/card-advisor.png&quot; width=&quot;250&quot; height=&quot;150&quot; alt=&quot;Talk to an advisor&quot; style=&quot;width:250px;height:auto;border-radius:10px;&quot;&gt;&lt;/a&gt;
           &lt;h3 class=&quot;dm-head&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:24px;font-weight:bold;color:#0A1F44;margin:18px 0 8px;&quot;&gt;Talk to an advisor&lt;/h3&gt;
           &lt;p class=&quot;dm-text&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#334155;margin:0 0 12px;&quot;&gt;Get help choosing subjects that match your goals.&lt;/p&gt;
           &lt;a href=&quot;https://example.edu/advisor&quot; target=&quot;_blank&quot; class=&quot;dm-link&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:20px;font-weight:bold;color:#0B5CAD;&quot;&gt;Book a call &amp;rarr;&lt;/a&gt;
@@ -624,7 +630,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
       &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
         &lt;tr&gt;
           &lt;td class=&quot;stack stack-gap&quot; width=&quot;230&quot; valign=&quot;middle&quot; style=&quot;width:230px;padding:0 24px 0 0;&quot;&gt;
-            &lt;div pardot-region=&quot;&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisal8143.github.io/assets/img/card-campus.png&quot; width=&quot;230&quot; height=&quot;138&quot; alt=&quot;Campus experience days&quot; style=&quot;width:230px;height:auto;border-radius:10px;&quot;&gt;&lt;/div&gt;
+            &lt;div pardot-region=&quot;&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisalirfan143.github.io/assets/img/card-campus.png&quot; width=&quot;230&quot; height=&quot;138&quot; alt=&quot;Campus experience days&quot; style=&quot;width:230px;height:auto;border-radius:10px;&quot;&gt;&lt;/div&gt;
           &lt;/td&gt;
           &lt;td class=&quot;stack&quot; valign=&quot;middle&quot;&gt;
             &lt;div pardot-region=&quot;&quot;&gt;
@@ -644,7 +650,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
       &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
         &lt;tr&gt;
           &lt;td class=&quot;stack stack-gap&quot; width=&quot;230&quot; valign=&quot;middle&quot; dir=&quot;ltr&quot; style=&quot;width:230px;padding:0 0 0 24px;&quot;&gt;
-            &lt;div pardot-region=&quot;&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisal8143.github.io/assets/img/card-career.png&quot; width=&quot;230&quot; height=&quot;138&quot; alt=&quot;Career outcomes&quot; style=&quot;width:230px;height:auto;border-radius:10px;&quot;&gt;&lt;/div&gt;
+            &lt;div pardot-region=&quot;&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisalirfan143.github.io/assets/img/card-career.png&quot; width=&quot;230&quot; height=&quot;138&quot; alt=&quot;Career outcomes&quot; style=&quot;width:230px;height:auto;border-radius:10px;&quot;&gt;&lt;/div&gt;
           &lt;/td&gt;
           &lt;td class=&quot;stack&quot; valign=&quot;middle&quot; dir=&quot;ltr&quot; style=&quot;text-align:left;&quot;&gt;
             &lt;div pardot-region=&quot;&quot;&gt;
@@ -745,10 +751,10 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
             &lt;div pardot-region=&quot;&quot;&gt;
               &lt;table role=&quot;presentation&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; align=&quot;center&quot;&gt;
                 &lt;tr&gt;
-                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://www.linkedin.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-linkedin.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;LinkedIn&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
-                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://www.youtube.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-youtube.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;YouTube&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
-                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://www.facebook.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-facebook.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;Facebook&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
-                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://x.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-x.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;X&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://www.linkedin.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-linkedin.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;LinkedIn&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://www.youtube.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-youtube.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;YouTube&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://www.facebook.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-facebook.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;Facebook&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+                  &lt;td style=&quot;padding:0 6px;&quot;&gt;&lt;a href=&quot;https://x.com/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-x.png&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;X&quot; style=&quot;width:32px;height:32px;background:#0A1F44;border-radius:16px;&quot;&gt;&lt;/a&gt;&lt;/td&gt;
                 &lt;/tr&gt;
               &lt;/table&gt;
             &lt;/div&gt;
@@ -779,7 +785,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
 &lt;/div&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/emails/pardot-master-template.html" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/emails/pardot-master-template.html" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-webinar" aria-labelledby="tab-webinar" hidden>
           <div class="panel-desc"><ul><li>Dark-by-design palette locked with color-scheme &quot;only&quot; to stop auto-inversion</li><li>Two-session APAC / EMEA block whose divider flips from vertical to horizontal on mobile</li><li>HTML buttons instead of image buttons, so CTAs work with images off</li><li>Repeatable feature rows marketers can add or remove</li></ul></div>
@@ -862,14 +868,14 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
   &lt;!-- ===== LOGO ===== --&gt;
   &lt;tr pardot-repeatable=&quot;&quot;&gt;
     &lt;td align=&quot;center&quot; style=&quot;padding:28px 0 24px;&quot;&gt;
-      &lt;div pardot-region=&quot;&quot;&gt;&lt;a href=&quot;https://faisal8143.github.io/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/logo-light.png&quot; width=&quot;180&quot; height=&quot;43&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:180px;height:43px;margin:0 auto;&quot;&gt;&lt;/a&gt;&lt;/div&gt;
+      &lt;div pardot-region=&quot;&quot;&gt;&lt;a href=&quot;https://faisalirfan143.github.io/&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/logo-light.png&quot; width=&quot;180&quot; height=&quot;43&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:180px;height:43px;margin:0 auto;&quot;&gt;&lt;/a&gt;&lt;/div&gt;
     &lt;/td&gt;
   &lt;/tr&gt;
 
   &lt;!-- ===== HERO ===== --&gt;
   &lt;tr pardot-repeatable=&quot;&quot;&gt;
     &lt;td align=&quot;center&quot; class=&quot;px&quot; style=&quot;padding:0 30px;&quot;&gt;
-      &lt;div pardot-region=&quot;&quot;&gt;&lt;a href=&quot;https://example.edu/webinar&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisal8143.github.io/assets/img/hero-webinar.png&quot; width=&quot;540&quot; height=&quot;266&quot; alt=&quot;Live webinar: AI in the classroom. Practical tools for faster, fairer feedback. Wednesday 18 November 2026.&quot; style=&quot;width:540px;height:auto;max-width:540px;border-radius:10px;&quot;&gt;&lt;/a&gt;&lt;/div&gt;
+      &lt;div pardot-region=&quot;&quot;&gt;&lt;a href=&quot;https://example.edu/webinar&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;fluid&quot; src=&quot;https://faisalirfan143.github.io/assets/img/hero-webinar.png&quot; width=&quot;540&quot; height=&quot;266&quot; alt=&quot;Live webinar: AI in the classroom. Practical tools for faster, fairer feedback. Wednesday 18 November 2026.&quot; style=&quot;width:540px;height:auto;max-width:540px;border-radius:10px;&quot;&gt;&lt;/a&gt;&lt;/div&gt;
     &lt;/td&gt;
   &lt;/tr&gt;
 
@@ -914,7 +920,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
           &lt;td style=&quot;padding:18px 28px 0;&quot;&gt;
             &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
               &lt;tr&gt;
-                &lt;td width=&quot;56&quot; valign=&quot;top&quot; style=&quot;width:56px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/icon-scope.png&quot; width=&quot;40&quot; height=&quot;40&quot; alt=&quot;&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+                &lt;td width=&quot;56&quot; valign=&quot;top&quot; style=&quot;width:56px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/icon-scope.png&quot; width=&quot;40&quot; height=&quot;40&quot; alt=&quot;&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
                 &lt;td valign=&quot;top&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#CBD5E1;&quot;&gt;
                   &lt;div pardot-region=&quot;&quot;&gt;&lt;strong style=&quot;color:#5EEAD4;&quot;&gt;Start from the full picture.&lt;/strong&gt; How to set up rubrics so AI suggestions match your marking criteria, not a generic standard.&lt;/div&gt;
                 &lt;/td&gt;
@@ -926,7 +932,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
           &lt;td style=&quot;padding:18px 28px 0;&quot;&gt;
             &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
               &lt;tr&gt;
-                &lt;td width=&quot;56&quot; valign=&quot;top&quot; style=&quot;width:56px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/icon-trace.png&quot; width=&quot;40&quot; height=&quot;40&quot; alt=&quot;&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+                &lt;td width=&quot;56&quot; valign=&quot;top&quot; style=&quot;width:56px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/icon-trace.png&quot; width=&quot;40&quot; height=&quot;40&quot; alt=&quot;&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
                 &lt;td valign=&quot;top&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#CBD5E1;&quot;&gt;
                   &lt;div pardot-region=&quot;&quot;&gt;&lt;strong style=&quot;color:#5EEAD4;&quot;&gt;Show your working.&lt;/strong&gt; Workflows that keep every AI suggestion linked to the student work it came from.&lt;/div&gt;
                 &lt;/td&gt;
@@ -938,7 +944,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
           &lt;td style=&quot;padding:18px 28px 28px;&quot;&gt;
             &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
               &lt;tr&gt;
-                &lt;td width=&quot;56&quot; valign=&quot;top&quot; style=&quot;width:56px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/icon-shield.png&quot; width=&quot;40&quot; height=&quot;40&quot; alt=&quot;&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+                &lt;td width=&quot;56&quot; valign=&quot;top&quot; style=&quot;width:56px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/icon-shield.png&quot; width=&quot;40&quot; height=&quot;40&quot; alt=&quot;&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
                 &lt;td valign=&quot;top&quot; style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#CBD5E1;&quot;&gt;
                   &lt;div pardot-region=&quot;&quot;&gt;&lt;strong style=&quot;color:#5EEAD4;&quot;&gt;Stay in control.&lt;/strong&gt; Privacy settings, approval steps and the guardrails that keep teachers making the final call.&lt;/div&gt;
                 &lt;/td&gt;
@@ -970,7 +976,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
           &lt;td style=&quot;padding:24px 28px 0;&quot;&gt;
             &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
               &lt;tr&gt;
-                &lt;td width=&quot;96&quot; valign=&quot;middle&quot; style=&quot;width:96px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/speaker-ar.png&quot; width=&quot;80&quot; height=&quot;80&quot; alt=&quot;Presenter&quot; style=&quot;width:80px;height:80px;border-radius:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+                &lt;td width=&quot;96&quot; valign=&quot;middle&quot; style=&quot;width:96px;&quot;&gt;&lt;div pardot-region=&quot;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/speaker-ar.png&quot; width=&quot;80&quot; height=&quot;80&quot; alt=&quot;Presenter&quot; style=&quot;width:80px;height:80px;border-radius:40px;&quot;&gt;&lt;/div&gt;&lt;/td&gt;
                 &lt;td valign=&quot;middle&quot;&gt;
                   &lt;div pardot-region=&quot;&quot;&gt;
                     &lt;p style=&quot;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:16px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#5EEAD4;margin:0 0 6px;&quot;&gt;Presenter&lt;/p&gt;
@@ -1039,11 +1045,11 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
       &lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;
         &lt;tr&gt;
           &lt;td class=&quot;stack center&quot; valign=&quot;middle&quot; style=&quot;padding:0 0 16px;&quot;&gt;
-            &lt;div pardot-region=&quot;&quot;&gt;&lt;img class=&quot;logo-foot&quot; src=&quot;https://faisal8143.github.io/assets/img/logo-light.png&quot; width=&quot;140&quot; height=&quot;34&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:140px;height:34px;&quot;&gt;&lt;/div&gt;
+            &lt;div pardot-region=&quot;&quot;&gt;&lt;img class=&quot;logo-foot&quot; src=&quot;https://faisalirfan143.github.io/assets/img/logo-light.png&quot; width=&quot;140&quot; height=&quot;34&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:140px;height:34px;&quot;&gt;&lt;/div&gt;
           &lt;/td&gt;
           &lt;td class=&quot;stack center&quot; valign=&quot;middle&quot; align=&quot;right&quot; style=&quot;padding:0 0 16px;text-align:right;&quot;&gt;
             &lt;div pardot-region=&quot;&quot;&gt;
-              &lt;a href=&quot;https://www.linkedin.com/&quot; target=&quot;_blank&quot; style=&quot;display:inline-block;padding:0 4px;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-linkedin.png&quot; width=&quot;28&quot; height=&quot;28&quot; alt=&quot;LinkedIn&quot; style=&quot;width:28px;height:28px;display:inline-block;&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://www.youtube.com/&quot; target=&quot;_blank&quot; style=&quot;display:inline-block;padding:0 4px;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-youtube.png&quot; width=&quot;28&quot; height=&quot;28&quot; alt=&quot;YouTube&quot; style=&quot;width:28px;height:28px;display:inline-block;&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://x.com/&quot; target=&quot;_blank&quot; style=&quot;display:inline-block;padding:0 4px;&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/social-x.png&quot; width=&quot;28&quot; height=&quot;28&quot; alt=&quot;X&quot; style=&quot;width:28px;height:28px;display:inline-block;&quot;&gt;&lt;/a&gt;
+              &lt;a href=&quot;https://www.linkedin.com/&quot; target=&quot;_blank&quot; style=&quot;display:inline-block;padding:0 4px;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-linkedin.png&quot; width=&quot;28&quot; height=&quot;28&quot; alt=&quot;LinkedIn&quot; style=&quot;width:28px;height:28px;display:inline-block;&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://www.youtube.com/&quot; target=&quot;_blank&quot; style=&quot;display:inline-block;padding:0 4px;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-youtube.png&quot; width=&quot;28&quot; height=&quot;28&quot; alt=&quot;YouTube&quot; style=&quot;width:28px;height:28px;display:inline-block;&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://x.com/&quot; target=&quot;_blank&quot; style=&quot;display:inline-block;padding:0 4px;&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/social-x.png&quot; width=&quot;28&quot; height=&quot;28&quot; alt=&quot;X&quot; style=&quot;width:28px;height:28px;display:inline-block;&quot;&gt;&lt;/a&gt;
             &lt;/div&gt;
           &lt;/td&gt;
         &lt;/tr&gt;
@@ -1072,7 +1078,7 @@ footer{padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--muted
 &lt;/div&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/emails/webinar-edm-dark.html" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/emails/webinar-edm-dark.html" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-email" aria-labelledby="tab-email" hidden>
           <div class="panel-desc"><ul><li>AMPscript header with ordered DE lookups and safe fallbacks</li><li>Localised dates and UTM-tagged, alias-tracked CTAs</li><li>Hybrid layout that works in Outlook without media queries</li><li>CAN-SPAM / Spam Act footer using SFMC system strings</li></ul></div>
@@ -1109,7 +1115,7 @@ IF Empty(@termName) THEN SET @termName = &quot;the upcoming term&quot; ENDIF
 IF NOT Empty(@closeRaw) THEN SET @closeDate = FormatDate(@closeRaw, &quot;d MMMM yyyy&quot;, &quot;&quot;, &quot;en-AU&quot;) ELSE SET @closeDate = &quot;soon&quot; ENDIF
 
 SET @ctaUrl = Concat(&quot;https://example.edu/enrol?course=&quot;, URLEncode(@courseCode, 1, 1), &quot;&amp;utm_source=sfmc&amp;utm_medium=email&amp;utm_campaign=&quot;, URLEncode(emailname_, 1, 1))
-SET @img = &quot;https://faisal8143.github.io/assets/img/&quot;
+SET @img = &quot;https://faisalirfan143.github.io/assets/img/&quot;
 ]%%&lt;!DOCTYPE html&gt;
 &lt;html lang=&quot;en&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; xmlns:v=&quot;urn:schemas-microsoft-com:vml&quot; xmlns:o=&quot;urn:schemas-microsoft-com:office:office&quot;&gt;
 &lt;head&gt;
@@ -1173,7 +1179,7 @@ SET @img = &quot;https://faisal8143.github.io/assets/img/&quot;
   &lt;!-- HEADER --&gt;
   &lt;tr&gt;
     &lt;td class=&quot;dm-card px&quot; bgcolor=&quot;#FFFFFF&quot; style=&quot;background:#FFFFFF;padding:28px 40px;border-radius:12px 12px 0 0;&quot;&gt;
-      &lt;a href=&quot;https://faisal8143.github.io/&quot; alias=&quot;Header logo&quot; target=&quot;_blank&quot;&gt;
+      &lt;a href=&quot;https://faisalirfan143.github.io/&quot; alias=&quot;Header logo&quot; target=&quot;_blank&quot;&gt;
         &lt;img class=&quot;logo-dark&quot; src=&quot;%%=v(@img)=%%logo-dark.png&quot; width=&quot;200&quot; height=&quot;48&quot; alt=&quot;Northwind Learning&quot; style=&quot;width:200px;height:48px;&quot;&gt;
         &lt;!--[if !mso]&gt;&lt;!--&gt;&lt;img class=&quot;logo-light&quot; src=&quot;%%=v(@img)=%%logo-light.png&quot; width=&quot;200&quot; height=&quot;48&quot; alt=&quot;Northwind Learning&quot; style=&quot;display:none;max-height:0;overflow:hidden;width:200px;height:48px;&quot;&gt;&lt;!--&lt;![endif]--&gt;
       &lt;/a&gt;
@@ -1242,7 +1248,7 @@ SET @img = &quot;https://faisal8143.github.io/assets/img/&quot;
 &lt;/div&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/emails/responsive-master-template.html" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/emails/responsive-master-template.html" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-amp" aria-labelledby="tab-amp" hidden>
           <div class="panel-desc"><ul><li>Ordered DE lookup for the latest enquiry</li><li>Safe fallbacks so no field ever renders empty</li><li>Localised date formatting (en-AU)</li><li>Conditional content for new vs returning students</li></ul></div>
@@ -1310,7 +1316,7 @@ SET @isReturning = Lookup(&quot;Student_Status&quot;, &quot;IsReturning&quot;, &
 %%[ ELSE ]%%
   &lt;p style=&quot;margin:0 0 16px;font-family:Arial,sans-serif;font-size:16px;line-height:24px;&quot;&gt;New to Northwind? Here is how your first term works.&lt;/p&gt;
 %%[ ENDIF ]%%</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/ampscript/personalization.amp" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ampscript/personalization.amp" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-ssjs" aria-labelledby="tab-ssjs" hidden>
           <div class="panel-desc"><ul><li>POST-only handler with server-side validation and a honeypot spam trap</li><li>Upsert keyed on SubscriberKey</li><li>Errors logged to a DE, never shown to visitors</li><li>JSON response for a clean front-end UX</li></ul></div>
@@ -1381,7 +1387,7 @@ SET @isReturning = Lookup(&quot;Student_Status&quot;, &quot;IsReturning&quot;, &
   Platform.Response.SetResponseHeader(&quot;Content-Type&quot;, &quot;application/json&quot;);
   Write(Stringify(response));
 &lt;/script&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/ssjs/cloudpage-form-handler.ssjs" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ssjs/cloudpage-form-handler.ssjs" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-sql" aria-labelledby="tab-sql" hidden>
           <div class="panel-desc"><ul><li>90-day opens and clicks from _Open and _Click</li><li>Weighted score with Hot / Warm / Cold segments</li><li>Excludes hard bounces and inactive subscribers</li><li>Overwrite target DE for daily refresh</li></ul></div>
@@ -1433,7 +1439,7 @@ WHERE s.Status = &#x27;active&#x27;
         AND b.BounceCategory = &#x27;Hard bounce&#x27;
         AND b.EventDate &gt;= DATEADD(DAY, -90, GETDATE())
   )</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/sql/engaged-subscribers-90d.sql" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/engaged-subscribers-90d.sql" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-pref" aria-labelledby="tab-pref" hidden>
           <div class="panel-desc"><ul><li>Secure subscriber lookup from the email link, no raw email in the URL</li><li>Topics and frequency saved with UpsertData</li><li>Global unsubscribe via LogUnsubEvent keeps All Subscribers in sync</li><li>Accessible, mobile-first single-page form</li></ul></div>
@@ -1539,7 +1545,7 @@ ENDIF
 &lt;/main&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/cloudpages/preference-center.html" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/cloudpages/preference-center.html" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-wsproxy" aria-labelledby="tab-wsproxy" hidden>
           <div class="panel-desc"><ul><li>WSProxy createItem for TriggeredSend, lighter than the Core library</li><li>Personalisation attributes passed per subscriber</li><li>One retry on transient errors</li><li>Outcome logged to a Send_Log DE</li></ul></div>
@@ -1594,7 +1600,7 @@ ENDIF
     Write(&quot;&lt;!-- send failed --&gt;&quot;);
   }
 &lt;/script&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/ssjs/wsproxy-triggered-send.ssjs" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ssjs/wsproxy-triggered-send.ssjs" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-dedupe" aria-labelledby="tab-dedupe" hidden>
           <div class="panel-desc"><ul><li>ROW_NUMBER partitioned by normalised email</li><li>Keeps only the latest enquiry before journey entry</li><li>Trims and lower-cases keys to stop duplicates</li><li>Filters out invalid email patterns</li></ul></div>
@@ -1629,7 +1635,7 @@ FROM (
     WHERE r.EmailAddress LIKE &#x27;%_@_%._%&#x27;
 ) e
 WHERE e.rn = 1</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/sql/dedupe-latest-enquiry.sql" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/dedupe-latest-enquiry.sql" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-lp" aria-labelledby="tab-lp" hidden>
           <div class="panel-desc"><ul><li>%%content%% renders the Pardot form inside a branded card</li><li>pardot-region areas editable in the WYSIWYG editor</li><li>Two-column hero that stacks on mobile</li><li>Pairs with pardot/form-styles.css</li></ul></div>
@@ -1680,7 +1686,7 @@ WHERE e.rn = 1</code></pre></div>
 &lt;body&gt;
 &lt;header&gt;
   &lt;div class=&quot;wrap&quot;&gt;
-    &lt;div pardot-region=&quot;logo&quot; pardot-region-type=&quot;image&quot;&gt;&lt;img src=&quot;https://faisal8143.github.io/assets/img/logo-dark.png&quot; alt=&quot;Northwind Learning&quot; width=&quot;180&quot; height=&quot;43&quot;&gt;&lt;/div&gt;
+    &lt;div pardot-region=&quot;logo&quot; pardot-region-type=&quot;image&quot;&gt;&lt;img src=&quot;https://faisalirfan143.github.io/assets/img/logo-dark.png&quot; alt=&quot;Northwind Learning&quot; width=&quot;180&quot; height=&quot;43&quot;&gt;&lt;/div&gt;
     &lt;a href=&quot;tel:+611300000000&quot; style=&quot;color:var(--blue);font-weight:bold;text-decoration:none&quot;&gt;1300 000 000&lt;/a&gt;
   &lt;/div&gt;
 &lt;/header&gt;
@@ -1721,7 +1727,7 @@ WHERE e.rn = 1</code></pre></div>
 &lt;/footer&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/pardot/landing-pages/layout-template.html" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/pardot/landing-pages/layout-template.html" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-fh" aria-labelledby="tab-fh" hidden>
           <div class="panel-desc"><ul><li>Posts to a form handler via hidden iframe, keeping visitor tracking</li><li>Captures UTM and GCLID for attribution</li><li>Accessible inline validation with aria-invalid</li><li>Double-submit protection and success state</li></ul></div>
@@ -1797,7 +1803,7 @@ WHERE e.rn = 1</code></pre></div>
     }, { once: true });
   });
 })();</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/pardot/form-handler-integration.js" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/pardot/form-handler-integration.js" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
         <div class="panel" role="tabpanel" id="panel-css" aria-labelledby="tab-css" hidden>
           <div class="panel-desc"><ul><li>Styles Pardot default form markup, no HTML edits</li><li>Accessible focus and error states</li><li>16px inputs to prevent iOS zoom</li><li>Responsive submit button</li></ul></div>
@@ -1909,7 +1915,7 @@ WHERE e.rn = 1</code></pre></div>
 @media (min-width: 640px) {
   #pardot-form p.submit input[type=&quot;submit&quot;] { width: auto; }
 }</code></pre></div>
-          <a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/pardot/form-styles.css" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/pardot/form-styles.css" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
       </div>
     </div>
@@ -1938,7 +1944,7 @@ WHERE e.rn = 1</code></pre></div>
         <span class="pick-tag mc">Mailchimp</span><b>Monthly newsletter</b><span>Editable, repeatable articles</span></button>
     </div>
     <div class="preview-bar">
-      <span><a class="gh-link js-open-full" href="emails/previews/pardot-master.html" target="_blank" rel="noopener">Open full size &#8599;</a> &nbsp; <a class="gh-link js-open-code" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/emails/pardot-master-template.html" target="_blank" rel="noopener">View source &#8599;</a></span>
+      <span><a class="gh-link js-open-full" href="emails/previews/pardot-master.html" target="_blank" rel="noopener">Open full size &#8599;</a> &nbsp; <a class="gh-link js-open-code" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/emails/pardot-master-template.html" target="_blank" rel="noopener">View source &#8599;</a></span>
       <div class="seg" role="group" aria-label="Preview size">
         <button type="button" data-view="desktop" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Desktop</button>
         <button type="button" data-view="mobile" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>Mobile</button>
@@ -2098,7 +2104,7 @@ ELSE
   SET @feeDisplay = &quot;&quot;
 ENDIF
 ]%%
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/ampscript/template.amp" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ampscript/template.amp" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-amppat" aria-labelledby="tab-amppat" hidden>
           <div class="panel-desc"><ul><li>Ten patterns with the reasoning: each one exists because something went wrong in a real send</li><li>Covers fallbacks, ordered lookups, date locales, loops, boolean handling and failing soft on CloudPages</li><li>Ends with the pre-send checklist I run before anything goes out</li></ul></div>
@@ -2318,7 +2324,7 @@ hand means it ships to production once.
 | Loops capped | A data error should not time out the send |
 | Test send with the debug footer | Confirms the logic, not just the rendering |
 | Litmus across Outlook, Gmail, Apple Mail, dark mode | Rendering is separate from logic |
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/ampscript/patterns.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ampscript/patterns.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-ampsql" aria-labelledby="tab-ampsql" hidden>
           <div class="panel-desc"><ul><li>Builds the sendable audience and applies every suppression rule in one pass</li><li>Keeps the suppression reason on the row, so a drop in audience size is explainable without re-running anything</li><li>Includes send-fatigue suppression: anyone who already got three sends in seven days</li><li>Window function picks the latest enquiry per subscriber rather than an arbitrary row</li></ul></div>
@@ -2435,7 +2441,7 @@ WHERE s.Status = &#x27;active&#x27;
   not an afternoon.
   --------------------------------------------------------------------------
 */
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/sql/subscriber-attributes-suppression.sql" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/subscriber-attributes-suppression.sql" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-ampeng" aria-labelledby="tab-ampeng" hidden>
           <div class="panel-desc"><ul><li>Tokenizer, recursive-descent parser and evaluator for the AMPscript subset, with no dependencies</li><li>Flattens the template into one program so an IF opened in one block can gate the HTML before its ENDIF</li><li>Implements the documented behaviour of the lookup, string, date and number functions closely enough to preview real personalisation logic</li></ul></div>
@@ -2885,7 +2891,7 @@ WHERE s.Status = &#x27;active&#x27;
 
   global.MiniAmp = { render: render, tokenize: tokenize, Parser: Parser };
 })(window);
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/ampscript/engine.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/ampscript/engine.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
       </div>
     </div>
@@ -3044,7 +3050,7 @@ window.JOURNEY = {
     }
   ]
 };
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/journeys/journey-model.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/journeys/journey-model.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-jsim" aria-labelledby="tab-jsim" hidden>
           <div class="panel-desc"><ul><li>Walks a contact through the model and records why every decision went the way it did</li><li>Checks goal and exit criteria during waits, not only between activities &mdash; which is what makes a converted contact leave mid-wait</li><li>Engagement splits evaluate against a fixed window, so a late open does not change a decision already made</li></ul></div>
@@ -3218,7 +3224,7 @@ window.JOURNEY = {
   window.journeyEdgesFrom = edgesFrom;
   window.journeyFmtHour = fmt;
 })();
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/journeys/simulator.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/journeys/simulator.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
       </div>
     </div>
@@ -3404,7 +3410,7 @@ Platform details above were checked against public documentation and
 practitioner writing in November 2026. Marketing Cloud Next is changing
 release to release, so verify anything marked **verify** against the current
 Salesforce documentation before relying on it in a client engagement.
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/mc-next/readiness-audit.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/mc-next/readiness-audit.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-dmodel" aria-labelledby="tab-dmodel" hidden>
           <div class="panel-desc"><ul><li>The model as data: attribute groups, the data extensions inside them, field types and the relationship back to the Contact Key</li><li>Each data extension carries the reason it exists, which is the part that is usually undocumented</li></ul></div>
@@ -3528,14 +3534,515 @@ window.DATA_MODEL = {
       d: &#x27;Campaign_Audience is rebuilt per send and overwritten. Nothing of value lives only there, so it can be dropped and rebuilt at any time without losing history.&#x27; }
   ]
 };
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/sfmc/data-model/model.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/data-model/model.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ghl" data-gallery>
+<section id="integration">
+  <div class="container">
+    <div class="eyebrow">Integration and support</div>
+    <h2>Connecting Marketing Cloud, and keeping it running</h2>
+    <p class="sub">API work, CRM data, channel rules, fault finding and release checks. Reference samples for a fictional brand.</p>
+    <div class="work">
+      <div class="tabs" role="tablist" aria-label="Integration and support samples">
+        <button class="tab" role="tab" id="tab-apicl" aria-selected="true" aria-controls="panel-apicl" tabindex="0"><b>REST &amp; SOAP client</b><span>Node.js &middot; auth, retries, batching, paging</span></button>
+        <button class="tab" role="tab" id="tab-apits" aria-selected="false" aria-controls="panel-apits" tabindex="-1"><b>Automated tests</b><span>10 tests &middot; no org or credentials needed</span></button>
+        <button class="tab" role="tab" id="tab-crmsql" aria-selected="false" aria-controls="panel-crmsql" tabindex="-1"><b>CRM audience query</b><span>SQL &middot; synchronized Sales &amp; Service Cloud data</span></button>
+        <button class="tab" role="tab" id="tab-chansql" aria-selected="false" aria-controls="panel-chansql" tabindex="-1"><b>Channel selection</b><span>SQL &middot; WhatsApp, SMS, push, email</span></button>
+        <button class="tab" role="tab" id="tab-runbk" aria-selected="false" aria-controls="panel-runbk" tabindex="-1"><b>Troubleshooting runbook</b><span>Journeys &middot; data sync &middot; rendering &middot; delivery</span></button>
+        <button class="tab" role="tab" id="tab-uatck" aria-selected="false" aria-controls="panel-uatck" tabindex="-1"><b>UAT &amp; deployment checklist</b><span>Before, during and after go-live</span></button>
+      </div>
+      <div>
+        <div class="panel" role="tabpanel" id="panel-apicl" aria-labelledby="tab-apicl">
+          <div class="panel-desc"><ul><li>Renews an expired token once, backs off on rate limits, and fails at once on a bad request</li><li>Repeats an upsert safely, but never repeats a journey event that may already have worked</li><li>Reads the SOAP status as well as the HTTP code, because SOAP can report an error inside HTTP 200</li></ul></div>
+          <div class="code-card"><div class="code-head"><span class="fname">sfmc/integration/mc-client.js</span><button class="copy" type="button" data-target="code-apicl">Copy</button></div><pre tabindex="0"><code id="code-apicl">/*
+  ==========================================================================
+  NORTHWIND LEARNING | MARKETING CLOUD REST + SOAP CLIENT
+  Author: Faisal Irfan | github.com/faisal8143
+  ==========================================================================
+  Connects an external system (website, CRM middleware, order system) to
+  Marketing Cloud Engagement. Node 18+, no dependencies.
+
+    token()          OAuth 2.0 client credentials, cached until near expiry
+    upsertRows()     REST: async upsert into a Data Extension, in batches
+    fireEvent()      REST: put a contact into a Journey Builder entry event
+    sendMessage()    REST: one transactional email or SMS
+    retrieveRows()   SOAP: read a Data Extension, following every page
+
+  Runs server side only. The client secret must never reach a browser or a
+  CloudPage, so pass it in from an environment variable.
+  Tests: node --test sfmc/integration/mc-client.test.js
+*/
+&#x27;use strict&#x27;;
+
+const RETRYABLE = new Set([429, 500, 502, 503, 504]);
+
+const xml = (v) =&gt; String(v).replace(/[&lt;&gt;&amp;&quot;&#x27;]/g, (c) =&gt; (
+  { &#x27;&lt;&#x27;: &#x27;&amp;lt;&#x27;, &#x27;&gt;&#x27;: &#x27;&amp;gt;&#x27;, &#x27;&amp;&#x27;: &#x27;&amp;amp;&#x27;, &#x27;&quot;&#x27;: &#x27;&amp;quot;&#x27;, &quot;&#x27;&quot;: &#x27;&amp;apos;&#x27; }[c]));
+const unxml = (v) =&gt; v.replace(/&amp;(lt|gt|quot|apos|amp);/g, (_, n) =&gt; (
+  { lt: &#x27;&lt;&#x27;, gt: &#x27;&gt;&#x27;, quot: &#x27;&quot;&#x27;, apos: &quot;&#x27;&quot;, amp: &#x27;&amp;&#x27; }[n]));
+const tag = (s, name) =&gt; {
+  const m = s.match(new RegExp(`&lt;(?:\\w+:)?${name}[^&gt;]*&gt;([\\s\\S]*?)&lt;/(?:\\w+:)?${name}&gt;`));
+  return m ? unxml(m[1]) : &#x27;&#x27;;
+};
+
+class MarketingCloud {
+  constructor({ subdomain, clientId, clientSecret, accountId, fetchFn = fetch, wait }) {
+    Object.assign(this, { subdomain, clientId, clientSecret, accountId, fetchFn });
+    this.wait = wait || ((ms) =&gt; new Promise((r) =&gt; setTimeout(r, ms)));
+    this.auth = null;
+  }
+
+  async token() {
+    if (this.auth &amp;&amp; Date.now() &lt; this.auth.expiresAt) return this.auth;
+    const res = await this.fetchFn(
+      `https://${this.subdomain}.auth.marketingcloudapis.com/v2/token`, {
+        method: &#x27;POST&#x27;,
+        headers: { &#x27;Content-Type&#x27;: &#x27;application/json&#x27; },
+        body: JSON.stringify({
+          grant_type: &#x27;client_credentials&#x27;,
+          client_id: this.clientId,
+          client_secret: this.clientSecret,
+          account_id: this.accountId          // the business unit (MID)
+        })
+      });
+    if (!res.ok) throw new Error(`Auth failed: HTTP ${res.status}`);
+    const t = await res.json();
+    this.auth = {
+      token: t.access_token,
+      rest: t.rest_instance_url.replace(/\/$/, &#x27;&#x27;),
+      soap: t.soap_instance_url.replace(/\/$/, &#x27;&#x27;),
+      expiresAt: Date.now() + (t.expires_in - 60) * 1000   // renew a minute early
+    };
+    return this.auth;
+  }
+
+  // One retry policy for every call. A 401 renews the token once; rate limits
+  // and server errors back off. Any other 4xx is our mistake, so it fails now.
+  // `repeatable: false` marks calls where a repeat could act on a person twice.
+  async request(build, { repeatable = true } = {}) {
+    let renewed = false;
+    for (let attempt = 0; ; attempt++) {
+      const auth = await this.token();
+      const { url, options } = build(auth);
+      const res = await this.fetchFn(url, options);
+      if (res.ok) return res;
+      if (res.status === 401 &amp;&amp; !renewed) { renewed = true; this.auth = null; continue; }
+      const safe = repeatable || res.status === 429;
+      if (RETRYABLE.has(res.status) &amp;&amp; safe &amp;&amp; attempt &lt; 3) {
+        await this.wait(2 ** attempt * 1000);
+        continue;
+      }
+      throw new Error(`HTTP ${res.status} from ${url}: ${(await res.text()).slice(0, 500)}`);
+    }
+  }
+
+  async rest(method, path, body, opts) {
+    const res = await this.request((auth) =&gt; ({
+      url: auth.rest + path,
+      options: {
+        method,
+        headers: { Authorization: `Bearer ${auth.token}`, &#x27;Content-Type&#x27;: &#x27;application/json&#x27; },
+        body: body &amp;&amp; JSON.stringify(body)
+      }
+    }), opts);
+    return res.json();
+  }
+
+  // An upsert is safe to repeat: the same key writes the same row.
+  // Accepted is not the same as written, so the request IDs are returned
+  // and importStatus() is checked before anything depends on the rows.
+  async upsertRows(deKey, rows, batchSize = 1000) {
+    const requestIds = [];
+    for (let i = 0; i &lt; rows.length; i += batchSize) {
+      const r = await this.rest(&#x27;PUT&#x27;,
+        `/data/v1/async/dataextensions/key:${encodeURIComponent(deKey)}/rows`,
+        { items: rows.slice(i, i + batchSize) });
+      requestIds.push(r.requestId);
+    }
+    return requestIds;
+  }
+
+  importStatus(requestId) {
+    return this.rest(&#x27;GET&#x27;, `/data/v1/async/${requestId}/status`);
+  }
+
+  // Not repeated after a 5xx: the first call may have worked, and a second
+  // one could enter the same person into the journey twice.
+  fireEvent(eventDefinitionKey, contactKey, data) {
+    return this.rest(&#x27;POST&#x27;, &#x27;/interaction/v1/events&#x27;, {
+      ContactKey: contactKey,
+      EventDefinitionKey: eventDefinitionKey,
+      Data: data
+    }, { repeatable: false });
+  }
+
+  // messageKey comes from the source record (for example &quot;enquiry-1042&quot;), so
+  // a repeated call reuses the key and can be traced back to that record.
+  sendMessage(channel, definitionKey, messageKey, { contactKey, to, attributes = {} }) {
+    if (![&#x27;email&#x27;, &#x27;sms&#x27;].includes(channel)) throw new Error(`Unsupported channel: ${channel}`);
+    return this.rest(&#x27;POST&#x27;,
+      `/messaging/v1/${channel}/messages/${encodeURIComponent(messageKey)}`,
+      { definitionKey, recipient: { contactKey, to, attributes } },
+      { repeatable: false });
+  }
+
+  async retrieveRows(deKey, fields) {
+    const rows = [];
+    let continueId = null;
+    do {
+      const res = await this.request((auth) =&gt; ({
+        url: `${auth.soap}/Service.asmx`,
+        options: {
+          method: &#x27;POST&#x27;,
+          headers: { &#x27;Content-Type&#x27;: &#x27;text/xml; charset=utf-8&#x27;, SOAPAction: &#x27;Retrieve&#x27; },
+          body: `&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;s:Envelope xmlns:s=&quot;http://schemas.xmlsoap.org/soap/envelope/&quot;&gt;
+  &lt;s:Header&gt;&lt;fueloauth xmlns=&quot;http://exacttarget.com&quot;&gt;${xml(auth.token)}&lt;/fueloauth&gt;&lt;/s:Header&gt;
+  &lt;s:Body&gt;
+    &lt;RetrieveRequestMsg xmlns=&quot;http://exacttarget.com/wsdl/partnerAPI&quot;&gt;
+      &lt;RetrieveRequest&gt;
+        &lt;ObjectType&gt;DataExtensionObject[${xml(deKey)}]&lt;/ObjectType&gt;
+        ${fields.map((f) =&gt; `&lt;Properties&gt;${xml(f)}&lt;/Properties&gt;`).join(&#x27;&#x27;)}
+        ${continueId ? `&lt;ContinueRequest&gt;${xml(continueId)}&lt;/ContinueRequest&gt;` : &#x27;&#x27;}
+      &lt;/RetrieveRequest&gt;
+    &lt;/RetrieveRequestMsg&gt;
+  &lt;/s:Body&gt;
+&lt;/s:Envelope&gt;`
+        }
+      }));
+      const body = await res.text();
+      const status = tag(body, &#x27;OverallStatus&#x27;);
+      // SOAP can report a failure inside an HTTP 200, so read the status too.
+      if (status !== &#x27;OK&#x27; &amp;&amp; status !== &#x27;MoreDataAvailable&#x27;) {
+        throw new Error(`SOAP Retrieve failed: ${status || &#x27;no status returned&#x27;}`);
+      }
+      for (const [result] of body.matchAll(/&lt;Results[\s\S]*?&lt;\/Results&gt;/g)) {
+        const row = {};
+        for (const [p] of result.matchAll(/&lt;Property&gt;[\s\S]*?&lt;\/Property&gt;/g)) {
+          row[tag(p, &#x27;Name&#x27;)] = tag(p, &#x27;Value&#x27;);
+        }
+        rows.push(row);
+      }
+      continueId = status === &#x27;MoreDataAvailable&#x27; ? tag(body, &#x27;RequestID&#x27;) : null;
+    } while (continueId);
+    return rows;
+  }
+}
+
+module.exports = { MarketingCloud };
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/integration/mc-client.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-apits" aria-labelledby="tab-apits" hidden>
+          <div class="panel-desc"><ul><li>Runs against a fake Marketing Cloud, so anyone can check it with one command</li><li>Covers token renewal, rate limits, batches, duplicate journey entry and SOAP paging</li></ul></div>
+          <div class="code-card"><div class="code-head"><span class="fname">sfmc/integration/mc-client.test.js</span><button class="copy" type="button" data-target="code-apits">Copy</button></div><pre tabindex="0"><code id="code-apits">&#x27;use strict&#x27;;
+/* Runs against a fake Marketing Cloud, so no org or credentials are needed.
+   node --test sfmc/integration/mc-client.test.js */
+const test = require(&#x27;node:test&#x27;);
+const assert = require(&#x27;node:assert/strict&#x27;);
+const { MarketingCloud } = require(&#x27;./mc-client.js&#x27;);
+
+function setup(replies) {
+  const calls = [], waits = [];
+  let logins = 0;
+  const reply = (status, body) =&gt; ({
+    ok: status &lt; 400, status,
+    json: async () =&gt; body,
+    text: async () =&gt; (typeof body === &#x27;string&#x27; ? body : JSON.stringify(body))
+  });
+  const mc = new MarketingCloud({
+    subdomain: &#x27;demo&#x27;, clientId: &#x27;id&#x27;, clientSecret: &#x27;secret&#x27;, accountId: 1,
+    wait: async (ms) =&gt; { waits.push(ms); },
+    fetchFn: async (url, options) =&gt; {
+      if (url.endsWith(&#x27;/v2/token&#x27;)) {
+        logins++;
+        return reply(200, { access_token: `t${logins}`, expires_in: 1079,
+          rest_instance_url: &#x27;https://rest.test/&#x27;, soap_instance_url: &#x27;https://soap.test/&#x27; });
+      }
+      calls.push({ url, ...options });
+      return reply(...replies.shift());
+    }
+  });
+  return { mc, calls, waits, logins: () =&gt; logins };
+}
+
+test(&#x27;the token is reused between calls&#x27;, async () =&gt; {
+  const s = setup([[200, {}], [200, {}]]);
+  await s.mc.importStatus(&#x27;a&#x27;); await s.mc.importStatus(&#x27;b&#x27;);
+  assert.equal(s.logins(), 1);
+});
+
+test(&#x27;an expired token is renewed once and the call repeated&#x27;, async () =&gt; {
+  const s = setup([[401, &#x27;&#x27;], [200, { ok: 1 }]]);
+  assert.deepEqual(await s.mc.importStatus(&#x27;a&#x27;), { ok: 1 });
+  assert.equal(s.calls[1].headers.Authorization, &#x27;Bearer t2&#x27;);
+});
+
+test(&#x27;a second 401 stops instead of looping&#x27;, async () =&gt; {
+  const s = setup([[401, &#x27;&#x27;], [401, &#x27;no scope&#x27;]]);
+  await assert.rejects(s.mc.importStatus(&#x27;a&#x27;), /HTTP 401/);
+});
+
+test(&#x27;rows are upserted in batches&#x27;, async () =&gt; {
+  const s = setup([[202, { requestId: &#x27;r1&#x27; }], [202, { requestId: &#x27;r2&#x27; }]]);
+  assert.deepEqual(await s.mc.upsertRows(&#x27;My DE&#x27;, [{ a: 1 }, { a: 2 }, { a: 3 }], 2), [&#x27;r1&#x27;, &#x27;r2&#x27;]);
+  assert.equal(s.calls[0].url, &#x27;https://rest.test/data/v1/async/dataextensions/key:My%20DE/rows&#x27;);
+  assert.equal(JSON.parse(s.calls[1].body).items.length, 1);
+});
+
+test(&#x27;an upsert backs off when rate limited&#x27;, async () =&gt; {
+  const s = setup([[429, &#x27;&#x27;], [503, &#x27;&#x27;], [202, { requestId: &#x27;r&#x27; }]]);
+  await s.mc.upsertRows(&#x27;DE&#x27;, [{ a: 1 }]);
+  assert.deepEqual(s.waits, [1000, 2000]);
+});
+
+test(&#x27;a journey event is not repeated after a server error&#x27;, async () =&gt; {
+  const s = setup([[500, &#x27;boom&#x27;]]);
+  await assert.rejects(s.mc.fireEvent(&#x27;Evt&#x27;, &#x27;c1&#x27;, {}), /HTTP 500/);
+  assert.equal(s.calls.length, 1);
+});
+
+test(&#x27;a bad request fails at once&#x27;, async () =&gt; {
+  const s = setup([[400, &#x27;bad field&#x27;]]);
+  await assert.rejects(s.mc.upsertRows(&#x27;DE&#x27;, [{}]), /bad field/);
+  assert.equal(s.waits.length, 0);
+});
+
+test(&#x27;an SMS carries the source record key&#x27;, async () =&gt; {
+  const s = setup([[202, { requestId: &#x27;r&#x27; }]]);
+  await s.mc.sendMessage(&#x27;sms&#x27;, &#x27;enquiry&#x27;, &#x27;enquiry-1042&#x27;, { contactKey: &#x27;c1&#x27;, to: &#x27;966500000000&#x27; });
+  assert.equal(s.calls[0].url, &#x27;https://rest.test/messaging/v1/sms/messages/enquiry-1042&#x27;);
+  assert.equal(JSON.parse(s.calls[0].body).recipient.contactKey, &#x27;c1&#x27;);
+});
+
+const page = (status, id, email) =&gt; `&lt;RetrieveResponseMsg&gt;&lt;OverallStatus&gt;${status}&lt;/OverallStatus&gt;
+&lt;RequestID&gt;${id}&lt;/RequestID&gt;&lt;Results xsi:type=&quot;DataExtensionObject&quot;&gt;&lt;Properties&gt;
+&lt;Property&gt;&lt;Name&gt;Email&lt;/Name&gt;&lt;Value&gt;${email}&lt;/Value&gt;&lt;/Property&gt;&lt;/Properties&gt;&lt;/Results&gt;&lt;/RetrieveResponseMsg&gt;`;
+
+test(&#x27;SOAP retrieve follows every page and decodes XML&#x27;, async () =&gt; {
+  const s = setup([[200, page(&#x27;MoreDataAvailable&#x27;, &#x27;p1&#x27;, &#x27;a&amp;amp;b@x.test&#x27;)], [200, page(&#x27;OK&#x27;, &#x27;p2&#x27;, &#x27;c@x.test&#x27;)]]);
+  assert.deepEqual(await s.mc.retrieveRows(&#x27;DE&#x27;, [&#x27;Email&#x27;]), [{ Email: &#x27;a&amp;b@x.test&#x27; }, { Email: &#x27;c@x.test&#x27; }]);
+  assert.match(s.calls[1].body, /&lt;ContinueRequest&gt;p1&lt;/);
+});
+
+test(&#x27;a SOAP error inside HTTP 200 is raised&#x27;, async () =&gt; {
+  const s = setup([[200, page(&#x27;Error: key not found&#x27;, &#x27;x&#x27;, &#x27;&#x27;)]]);
+  await assert.rejects(s.mc.retrieveRows(&#x27;DE&#x27;, [&#x27;Email&#x27;]), /key not found/);
+});
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/integration/mc-client.test.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-crmsql" aria-labelledby="tab-crmsql" hidden>
+          <div class="panel-desc"><ul><li>Uses the Salesforce Contact ID as the key, so tracking returns to the right person</li><li>Holds back anyone with an open support case from promotional sends</li></ul></div>
+          <div class="code-card"><div class="code-head"><span class="fname">sfmc/sql/crm-sync-case-suppression.sql</span><button class="copy" type="button" data-target="code-crmsql">Copy</button></div><pre tabindex="0"><code id="code-crmsql">/*
+  ==========================================================================
+  NORTHWIND LEARNING | CRM AUDIENCE WITH OPEN-CASE SUPPRESSION
+  Author: Faisal Irfan | github.com/faisal8143
+  ==========================================================================
+  Automation Studio query on synchronized data sources (Marketing Cloud
+  Connect). Builds a promotional audience from Salesforce CRM and holds back
+  anyone with an open support case.
+
+  Source      Contact_Salesforce, Account_Salesforce   (Sales Cloud)
+              Case_Salesforce                          (Service Cloud)
+  Target      CRM_Promo_Audience (Overwrite, PK SubscriberKey)
+
+  Notes       The Salesforce Contact ID is the SubscriberKey, so sends and
+              tracking attach to the same person in both systems.
+              In a child business unit, prefix each source with ENT.
+              Synchronized tables cannot be sent to directly. This query
+              creates the sendable copy.
+*/
+
+SELECT
+    c.Id                AS SubscriberKey,
+    c.Email             AS EmailAddress,
+    c.FirstName,
+    a.Name              AS AccountName,
+    a.Industry,
+    GETDATE()           AS BuiltAt
+FROM Contact_Salesforce c
+LEFT JOIN Account_Salesforce a
+       ON a.Id = c.AccountId
+WHERE c.Email IS NOT NULL
+  AND c.HasOptedOutOfEmail = 0
+  AND NOT EXISTS (
+      SELECT 1
+      FROM Case_Salesforce k
+      WHERE k.ContactId = c.Id
+        AND k.IsClosed = 0
+  )
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/crm-sync-case-suppression.sql" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-chansql" aria-labelledby="tab-chansql" hidden>
+          <div class="panel-desc"><ul><li>Consent is checked per channel, and hard-failed addresses are treated as missing</li><li>Contacts with no usable channel stay in the count, so the audience total can be explained</li></ul></div>
+          <div class="code-card"><div class="code-head"><span class="fname">sfmc/sql/channel-eligibility.sql</span><button class="copy" type="button" data-target="code-chansql">Copy</button></div><pre tabindex="0"><code id="code-chansql">/*
+  ==========================================================================
+  NORTHWIND LEARNING | ONE CHANNEL PER CONTACT (WHATSAPP, SMS, PUSH, EMAIL)
+  Author: Faisal Irfan | github.com/faisal8143
+  ==========================================================================
+  Automation Studio query. Decides which single channel each contact gets for
+  a reminder, so nobody receives the same message four times.
+
+  Source      Campaign_Audience (one row per contact)
+              Channel_Consent   (one row per contact + channel, PK on both)
+  Target      Reminder_Channel  (Overwrite, PK SubscriberKey)
+  Used by     a decision split in Journey Builder on SendChannel
+
+  Rules       1. No opt-in on a channel, no message on that channel.
+              2. An address that hard-failed is treated as no address.
+              3. The contact&#x27;s own preferred channel wins when it is usable.
+              4. Otherwise: WhatsApp, then SMS, then push, then email.
+              5. No usable channel: keep the row as &#x27;None&#x27; so it is counted.
+*/
+
+SELECT
+    r.SubscriberKey,
+    ISNULL(r.Channel, &#x27;None&#x27;)    AS SendChannel,
+    r.Address                    AS SendAddress,
+    GETDATE()                    AS BuiltAt
+FROM (
+    SELECT
+        a.SubscriberKey,
+        c.Channel,
+        c.Address,
+        ROW_NUMBER() OVER (
+            PARTITION BY a.SubscriberKey
+            ORDER BY
+                CASE WHEN c.Channel = a.PreferredChannel THEN 0 ELSE 1 END,
+                CASE c.Channel
+                    WHEN &#x27;WhatsApp&#x27; THEN 1
+                    WHEN &#x27;SMS&#x27;      THEN 2
+                    WHEN &#x27;Push&#x27;     THEN 3
+                    WHEN &#x27;Email&#x27;    THEN 4
+                    ELSE 9
+                END
+        ) AS rn
+    FROM Campaign_Audience a
+    LEFT JOIN Channel_Consent c
+           ON c.SubscriberKey = a.SubscriberKey
+          AND c.OptedIn = 1
+          AND c.HardFailed = 0
+          AND c.Address IS NOT NULL
+) r
+WHERE r.rn = 1
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/sql/channel-eligibility.sql" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-runbk" aria-labelledby="tab-runbk" hidden>
+          <div class="panel-desc"><ul><li>Follows one affected contact through every step to find where the chain breaks</li><li>Ends with a one-page root cause note, shown with a fictional example</li></ul></div>
+          <div class="code-card"><div class="code-head"><span class="fname">sfmc/operations/troubleshooting-runbook.md</span><button class="copy" type="button" data-target="code-runbk">Copy</button></div><pre tabindex="0"><code id="code-runbk"># Marketing Cloud troubleshooting runbook
+
+**Author:** Faisal Irfan · [github.com/faisal8143](https://github.com/faisal8143)
+
+Four faults, each checked from the cheapest test to the most expensive.
+First rule for all four: pick **one affected contact** and follow that person
+through every step. A single contact shows where the chain breaks.
+
+---
+
+## 1. A contact did not get a journey email
+
+| Check | Where | If it fails |
+|---|---|---|
+| Did the contact enter? | Journey history, filtered by Contact Key | Check the entry source ran, then entry filter and re-entry setting |
+| Which version are they in? | Journey version list | Contacts finish on the version they entered, so a fix in a new version will not reach them |
+| Where are they now? | Journey history | Still in a wait, or left through a goal or exit rule |
+| Was the send attempted? | `_Sent` data view by SubscriberKey | Nothing there: look at unsubscribe status, suppression lists and the AMPscript `RaiseError` path |
+| Was it delivered? | `_Bounce` data view | Read the bounce category before anyone resends |
+
+## 2. CRM data is missing or old
+
+1. Compare one record in Salesforce and in the synchronized table. Is it missing, or just old?
+2. Check the sync status and the last run time in Contact Builder.
+3. Missing field: confirm the field is selected for the sync, and that the integration user can see it.
+4. Synchronized table is right but the audience is wrong: the SQL query ran before the sync finished. Move the query later.
+5. Duplicate people: compare keys. A Lead ID, a Contact ID and an email address used as keys become three contacts.
+
+## 3. The email looks broken
+
+1. Get the exact client, version and a screenshot. &quot;Outlook&quot; is several different engines.
+2. Test the **sent** HTML, not the template. AMPscript output is often the cause.
+3. Outlook on Windows: look at missing table widths, padding on links and absent VML.
+4. Gmail cut off at the bottom: check the HTML size. Gmail clips large messages, which can hide the unsubscribe link.
+5. Remove blocks by half until it renders correctly. The last block removed holds the fault.
+
+## 4. SMS, push or WhatsApp did not arrive
+
+1. Check opt-in for **that channel**. Email consent does not cover SMS or WhatsApp.
+2. Check the number has a country code and no leading zero after it.
+3. Push: confirm the app registered this Contact Key and notifications are allowed on the device.
+4. WhatsApp: confirm the template is approved and its variables are all filled.
+5. Check quiet hours and send windows. The message may be held, not lost.
+
+---
+
+## Root cause note
+
+One page at most, written after a production fault:
+
+| Field | Example (fictional) |
+|---|---|
+| What people saw | 1,140 contacts got the reminder after they had applied |
+| When it started and stopped | 09:00 to 11:20, 4 March |
+| Cause | The application import ran at 10:00, after the 09:00 exit check |
+| Why testing missed it | Test contacts were updated by hand, so timing was never tested |
+| Fix | Import moved to 08:00, journey waits for the import to finish |
+| Prevention | UAT now includes one contact whose data changes mid-journey |
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/operations/troubleshooting-runbook.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-uatck" aria-labelledby="tab-uatck" hidden>
+          <div class="panel-desc"><ul><li>Tests a contact whose data changes mid-journey, not only the clean paths</li><li>Includes a written rollback and checks for the first 24 hours</li></ul></div>
+          <div class="code-card"><div class="code-head"><span class="fname">sfmc/operations/uat-deployment-checklist.md</span><button class="copy" type="button" data-target="code-uatck">Copy</button></div><pre tabindex="0"><code id="code-uatck"># UAT and production deployment checklist
+
+**Author:** Faisal Irfan · [github.com/faisal8143](https://github.com/faisal8143)
+
+Written for a journey with email, SMS and CRM data. Each line has an owner and a
+pass or fail. A journey goes live when every line passes, or the business
+owner accepts the failure in writing.
+
+## 1. Before UAT
+
+- [ ] Requirements list agreed, each with one way to prove it works
+- [ ] Test contacts cover every path, including one with missing data
+- [ ] Test sends can only reach internal addresses and numbers
+
+## 2. UAT
+
+- [ ] Every path walked from entry to exit, with the contact&#x27;s history saved
+- [ ] One contact&#x27;s data changed mid-journey: split and exit rule respond
+- [ ] Same contact entered twice: re-entry rule behaves as agreed
+- [ ] Blank first name, blank product, unknown language: fallback text shows
+- [ ] Emails checked in Outlook, Gmail, Apple Mail, dark mode and mobile
+- [ ] Every link clicked, tracking parameters present, unsubscribe works
+- [ ] Opted-out contact receives nothing on that channel
+- [ ] Audience count matches the count the business expects
+- [ ] Business owner signs off
+
+## 3. Deployment
+
+- [ ] Assets moved to production: content, Data Extensions, queries, automations, journey
+- [ ] External keys, sender profile, send classification and URLs point to production
+- [ ] Automation schedule checked in the account time zone
+- [ ] Rollback written down: what to stop, in which order, and who can do it
+- [ ] Journey activated with a small first audience
+
+## 4. First 24 hours
+
+- [ ] Entry count matches the source count
+- [ ] Sends, bounces and errors reviewed after the first hour
+- [ ] One real contact followed end to end
+- [ ] Full audience released
+- [ ] Handover note sent: what it does, where it lives, who to call
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/sfmc/operations/uat-deployment-checklist.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ghl" class="alt" data-gallery>
   <div class="container">
     <div class="eyebrow">GoHighLevel</div>
     <h2>Funnels, forms and CRM automation</h2>
@@ -3551,7 +4058,7 @@ window.DATA_MODEL = {
     </div>
 
     <div class="preview-bar">
-      <span><a class="gh-link js-open-full" href="ghl/funnels/course-guide-optin.html" target="_blank" rel="noopener">Open full size &#8599;</a> &nbsp; <a class="gh-link js-open-code" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/ghl/funnels/course-guide-optin.html" target="_blank" rel="noopener">View source &#8599;</a></span>
+      <span><a class="gh-link js-open-full" href="ghl/funnels/course-guide-optin.html" target="_blank" rel="noopener">Open full size &#8599;</a> &nbsp; <a class="gh-link js-open-code" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/ghl/funnels/course-guide-optin.html" target="_blank" rel="noopener">View source &#8599;</a></span>
       <div class="seg" role="group" aria-label="Preview size">
         <button type="button" data-view="desktop" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Desktop</button>
         <button type="button" data-view="mobile" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>Mobile</button>
@@ -3575,7 +4082,7 @@ window.DATA_MODEL = {
   </div>
 </section>
 
-<section id="ghl-code" class="alt">
+<section id="ghl-code">
   <div class="container">
     <div class="eyebrow">Platform code</div>
     <h2>What goes into the sub-account</h2>
@@ -3919,7 +4426,7 @@ window.DATA_MODEL = {
 
 /* Hide the GHL footer badge on white-label funnels (agency plan only) */
 .ghl-footer-badge, #ghl-badge { display: none !important; }
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/ghl/custom-css/funnel-theme.css" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/ghl/custom-css/funnel-theme.css" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-ghljs" aria-labelledby="tab-ghljs" hidden>
           <div class="panel-desc"><ul><li>GHL embeds forms in an iframe, so parent-page UTMs never reach them &mdash; this appends them to every form iframe and every internal link</li><li>First-touch attribution persists across funnel steps in sessionStorage</li><li>Listens for GHL's postMessage submit event and pushes a GA4/Ads conversion to the dataLayer</li><li>Double-submit guard with a 12-second release so a failed request never strands the visitor</li></ul></div>
@@ -4159,7 +4666,7 @@ window.DATA_MODEL = {
     }, { passive: true });
   })();
 })();
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/ghl/js/ghl-attribution-and-forms.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/ghl/js/ghl-attribution-and-forms.js" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
         <div class="panel" role="tabpanel" id="panel-ghlmake" aria-labelledby="tab-ghlmake" hidden>
           <div class="panel-desc"><ul><li>Webhook from a GHL workflow into Make for the work GHL workflows do badly: lookups, joins, scoring</li><li>Lead score as one expression instead of ten workflow branches</li><li>Idempotent on contact_id plus stage, because GHL retries failed webhooks</li><li>Error handler writes every failure to a sheet, so nothing is silently dropped</li></ul></div>
@@ -4252,9 +4759,31 @@ is one expression instead of ten workflow branches:
 - **Watch the operations count.** The router doubling every branch is the
   usual cause of a plan running out mid-month; filters belong before the
   router, not after it.
-</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisal8143/faisal8143.github.io/blob/main/ghl/automation/make-ghl-sync.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
+</code></pre></div><p style="margin:10px 0 0"><a class="gh-link" href="https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/ghl/automation/make-ghl-sync.md" target="_blank" rel="noopener">View on GitHub &#8594;</a></p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="alt">
+  <div class="container">
+    <div class="eyebrow">Freelance and agency work</div>
+    <h2>Fixed-scope offers for teams and agencies</h2>
+    <p class="sub">Clear scope, fixed price. Salesforce partner agencies can white-label any of these.</p>
+    <div class="grid-2">
+      <div class="card reveal"><span class="offer-meta">1–2 weeks · fixed price</span>
+        <h3>MC Next readiness audit</h3><p>Know what moves, what has to be rebuilt and what it will cost before you start a Marketing Cloud Next migration.</p>
+        <ul class="offer-list"><li>Inventory of AMPscript, SSJS, LookupRows and CloudPages</li><li>Data extension, consent and identity review</li><li>Risk report and a phased migration roadmap</li></ul></div>
+      <div class="card reveal"><span class="offer-meta">Monthly retainer</span>
+        <h3>White-label build support</h3><p>Extra build capacity for agencies when the queue backs up, on AEST, GMT or US-morning hours.</p>
+        <ul class="offer-list"><li>Emails, Content Builder templates, journeys, SQL</li><li>CloudPages, preference centres, Pardot forms</li><li>Braze, Marketo, Klaviyo and Mailchimp builds</li></ul></div>
+      <div class="card reveal"><span class="offer-meta">Fixed price</span>
+        <h3>AI-ready template system</h3><p>A modular master template that AI-drafted content can drop into without breaking brand, accessibility or rendering.</p>
+        <ul class="offer-list"><li>Slot-based master template, dark-mode tested</li><li>Locked brand blocks and content rules</li><li>Ready for Agentforce and Einstein content</li></ul></div>
+      <div class="card reveal"><span class="offer-meta">Fixed price</span>
+        <h3>Pardot health check</h3><p>For B2B teams on Account Engagement who want templates, forms and lead flow working properly.</p>
+        <ul class="offer-list"><li>Master email and landing page templates</li><li>Form styling, handlers and validation</li><li>Sync, scoring and grading fixes</li></ul></div>
     </div>
   </div>
 </section>
@@ -4291,18 +4820,17 @@ is one expression instead of ten workflow branches:
 <section id="certs" class="alt">
   <div class="container">
     <div class="eyebrow">Certifications</div>
-    <h2>8× Salesforce certified</h2>
+    <h2>7 active Salesforce credentials</h2>
     <p class="sub">Every credential is listed with its ID on my LinkedIn profile.</p>
     <ul class="certs">
+      <li>Marketing Cloud Engagement Developer <span>2023</span></li>
+      <li>Marketing Cloud Engagement Specialist (formerly Email Specialist) <span>2022</span></li>
+      <li>Marketing Cloud Engagement Administrator <span>2023</span></li>
       <li>Marketing Cloud Next Consultant <span>2026</span></li>
-      <li>Marketing Cloud Developer <span>2023</span></li>
-      <li>Marketing Cloud Administrator <span>2023</span></li>
-      <li>Marketing Cloud Email Specialist <span>2022</span></li>
-      <li>MC Account Engagement (Pardot) Specialist <span>2021</span></li>
-      <li>JavaScript Developer I <span>2023</span></li>
-      <li>Salesforce Certified Associate <span>2023</span></li>
-      <li>MC Personalization Accredited Professional <span>2023</span></li>
-      <li>Litmus Foundations <span>2023</span></li>
+      <li>Marketing Cloud Account Engagement (Pardot) Specialist <span>2021</span></li>
+      <li>Marketing Cloud Personalization Accredited Professional <span>2023</span></li>
+      <li>Salesforce Platform Foundations <span>2023</span></li>
+      <li>Litmus Foundations (Litmus) <span>2023</span></li>
     </ul>
   </div>
 </section>
@@ -4324,18 +4852,28 @@ is one expression instead of ten workflow branches:
   <div class="container">
     <div class="eyebrow">Experience</div>
     <h2>Where I've delivered</h2>
-    <p class="sub">Agency-side delivery for enterprise clients, working remotely on Australian business hours.</p>
+    <p class="sub">Agency delivery for enterprise clients, working from Karachi on Australian business hours.</p>
     <ol class="timeline">
       <li class="reveal">
-        <div class="t-head"><h3>Monks (formerly Media.Monks)</h3><span class="t-meta">2022 – 2026 · Remote · Australian clients</span></div>
+        <div class="t-head"><h3>Freelance, Upwork</h3><span class="t-meta">Oct 2026 – Present · Remote</span></div>
         <div class="t-role">Marketing Cloud Developer</div>
-        <p>Built and maintained SFMC and Pardot programs for Australian enterprise brands: master templates, journeys, automations, CloudPages and Pardot email and landing page systems. Supported both the Marketing Cloud and Pardot teams day to day.</p>
+        <p>Marketing Cloud, Pardot and email development for clients.</p>
+      </li>
+      <li class="reveal">
+        <div class="t-head"><h3>Monks (formerly Media.Monks)</h3><span class="t-meta">Feb 2022 – Oct 2026 · Hybrid · Australian clients</span></div>
+        <div class="t-role">Marketing Cloud Developer (from Aug 2025) · Senior Front End Developer (from Jul 2024) · Frontend Developer</div>
+        <p>Built journeys, automations, AMPscript emails, CloudPages and SQL audiences for Australian enterprise brands, at around 15 to 20 emails a month. Created a library of 20+ reusable components for UnitingWorld and standardised content blocks for the Open Universities Australia move from Pardot to SFMC. Supported the Marketing Cloud and Pardot teams day to day.</p>
         <div class="sectors"><span class="chip">Higher education</span><span class="chip">Healthcare & med-tech</span><span class="chip">Manufacturing & steel</span><span class="chip">Software</span><span class="chip">Non-profit</span><span class="chip">Aged care</span></div>
       </li>
       <li class="reveal">
-        <div class="t-head"><h3>Destined</h3><span class="t-meta">2019 – 2022</span></div>
-        <div class="t-role">Email & Marketing Automation Developer</div>
-        <p>Agency email development and marketing automation builds across multiple client accounts.</p>
+        <div class="t-head"><h3>Destined, a Monks company</h3><span class="t-meta">Oct 2019 – Jan 2022 · Hybrid · Australian clients</span></div>
+        <div class="t-role">Frontend Developer</div>
+        <p>Salesforce marketing emails, landing pages and forms for Australian clients.</p>
+      </li>
+      <li class="reveal">
+        <div class="t-head"><h3>Polani Global Technologies, Global Soft</h3><span class="t-meta">Apr 2016 – Aug 2019 · Karachi</span></div>
+        <div class="t-role">Frontend Developer · Junior Web Developer</div>
+        <p>Responsive websites and interfaces in HTML, CSS and JavaScript.</p>
       </li>
       <li class="reveal">
         <div class="t-head"><h3>BS Computer Science</h3><span class="t-meta">EIMS, Karachi · 2023</span></div>
@@ -4349,9 +4887,10 @@ is one expression instead of ten workflow branches:
   <div class="container">
     <div class="eyebrow">FAQ</div>
     <h2>Before we start</h2>
-    <p class="sub">The questions agencies and marketing teams usually ask first.</p>
+    <p class="sub">Questions from hiring teams first, then agencies.</p>
     <div class="faq">
-      <details class="reveal"><summary>Which time zones can you cover?</summary><p>I've worked on Australian (AEST) business hours for years, and I can also overlap with UK/Europe (GMT) and US mornings. Daily updates go out at the end of your working day.</p></details>
+      <details class="reveal"><summary>Are you open to a full-time remote role?</summary><p>Yes, and I can start immediately. I am based in Karachi and also open to relocation.</p></details>
+      <details class="reveal"><summary>Which time zones can you cover?</summary><p>I've worked on Australian (AEST) business hours for years. Karachi is two hours ahead of Riyadh and one hour ahead of Dubai, and I can also overlap with UK/Europe (GMT) and US mornings. Daily updates go out at the end of your working day.</p></details>
       <details class="reveal"><summary>How do you price work?</summary><p>Fixed price per build, or a monthly block of hours for ongoing work. You get a one-page scope and price before anything starts, so there are no surprise invoices.</p></details>
       <details class="reveal"><summary>Can you work white-label for our agency?</summary><p>Yes. I work under your agency's name, inside your process and tools, and your client never needs to know a contractor was involved.</p></details>
       <details class="reveal"><summary>How do you handle confidentiality and client data?</summary><p>I'm happy to sign your NDA. I work inside your Salesforce org or sandbox, keep client data out of public AI tools, and follow your security rules for access.</p></details>
@@ -4364,15 +4903,10 @@ is one expression instead of ten workflow branches:
 <section id="contact" class="alt">
   <div class="container">
     <div class="contact reveal">
-      <h2>Have a build queue or an MC Next question?</h2>
-      <p>Freelance projects, white-label agency work and full-time roles across SFMC, MC Next, Pardot, Braze, Marketo, Klaviyo and Mailchimp. Based in Karachi, open to relocation.</p>
-      <ol class="start">
-        <li><b>1</b><span>Send a short note about the work by email or on LinkedIn.</span></li>
-        <li><b>2</b><span>Get a one-page scope and a fixed price within one working day.</span></li>
-        <li><b>3</b><span>Start with a small paid test, then scale up.</span></li>
-      </ol>
+      <h2>Hiring for Marketing Cloud?</h2>
+      <p>I am available now for full-time remote roles, and open to relocation from Karachi. Freelance and agency projects are welcome too.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="mailto:faisalawan848@gmail.com?subject=Project%20enquiry">Email me</a>
+        <a class="btn btn-primary" href="mailto:faisalawan848@gmail.com?subject=Marketing%20Cloud%20role%20or%20project">Email me</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/faisalirfan-sfmc" target="_blank" rel="noopener">Message me on LinkedIn</a>
       </div>
       <p class="email-line">faisalawan848@gmail.com</p>
@@ -4383,8 +4917,8 @@ is one expression instead of ten workflow branches:
 
 <footer>
   <div class="container foot">
-    <span>© <span id="yr">2026</span> Faisal Irfan</span>
-    <span><a href="mailto:faisalawan848@gmail.com">faisalawan848@gmail.com</a> · All samples use a fictional brand. Client work is under NDA.</span>
+    <span>© <span id="yr">2027</span> Faisal Irfan</span>
+    <span><a href="mailto:faisalawan848@gmail.com">faisalawan848@gmail.com</a> · Nuix page shown with permission. All other samples use a fictional brand.</span>
   </div>
 </footer>
 
@@ -4447,7 +4981,7 @@ is one expression instead of ten workflow branches:
       picks.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
       if(frame) frame.src=b.getAttribute('data-src');
       if(openFull) openFull.href=b.getAttribute('data-src');
-      if(openCode&&b.getAttribute('data-code')) openCode.href='https://github.com/faisal8143/faisal8143.github.io/blob/main/'+b.getAttribute('data-code');
+      if(openCode&&b.getAttribute('data-code')) openCode.href='https://github.com/faisalirfan143/faisalirfan143.github.io/blob/main/'+b.getAttribute('data-code');
     })});
   });
 
